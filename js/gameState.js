@@ -49,6 +49,9 @@ export function createGameState({players = [], enemies = []} = {}) {
         powerUpDeck: {drawPile: [], discardPile: []},
         bossPowerUpIdsThisRound: [],
         bossShieldBroken: false,
+        activeEffects: [],
+        effectCounter: 0,
+        pendingRoll: null,
 
         combat: {
             enemyId: null, 
@@ -188,6 +191,61 @@ export function setBossShieldBroken(value){
     if (value === true) {
         state.bossShieldBroken = true
     }
+}
+
+export function addActiveEffect({effectId, playerId, data = {}} = {}){
+    if (typeof effectId !== "string" || effectId === "" || !getPlayer(playerId)){
+        return null
+    }
+    state.effectCounter += 1
+    const effect = {
+        instanceId: `efeito-${state.effectCounter}`,
+        effectId,
+        playerId,
+        data: {...data}
+    }
+    state.activeEffects.push(effect)
+    return effect
+}
+
+export function getActiveEffects(){
+    return state.activeEffects
+}
+
+export function removeActiveEffect(instanceId){
+    const index = state.activeEffects.findIndex((e) => e.instanceId === instanceId)
+    if (index === -1) return false
+    state.activeEffects.splice(index, 1)
+    return true
+}
+
+export function clearActiveEffects(){
+    state.activeEffects = []
+}
+
+export function setPendingRoll(roll){
+    if (roll === null || typeof roll !== "object" || Array.isArray(roll)){
+        throw new Error("setPendingRoll precisa de um objeto")
+    }
+    if (state.pendingRoll !== null){
+        throw new Error("Já existe uma rolagem pendente. Use clearPendingRoll() antes.")
+    }
+    state.pendingRoll = {...roll}
+    return state.pendingRoll
+}
+
+export function getPendingRoll(){
+    return state.pendingRoll
+}
+
+export function updatePendingRoll(changes){
+    if (state.pendingRoll === null) return null
+    Object.assign(state.pendingRoll, changes)
+    return state.pendingRoll
+}
+
+export function clearPendingRoll(){
+    state.pendingRoll = null
 }
 
 export function startCombat(enemyId){
