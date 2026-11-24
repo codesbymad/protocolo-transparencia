@@ -47,7 +47,7 @@ export function createGameState({players = [], enemies = []} = {}) {
 
         pawn: {position: null},
         powerUpDeck: {drawPile: [], discardPile: []},
-        powerupsUsedAgainstBossThisRound: 0,
+        bossPowerUpIdsThisRound: [],
         bossShieldBroken: false,
 
         combat: {
@@ -166,13 +166,22 @@ export function addToDiscard(cardId){
     state.powerUpDeck.discardPile.push(cardId)
 }
 
-export function addPowerupUsedAgainstBoss(){
-    state.powerupsUsedAgainstBossThisRound += 1
-    return state.powerupsUsedAgainstBossThisRound
+export function addBossPowerUp(powerUpId){
+    if (typeof powerUpId !== "string" || powerUpId === ""){
+        throw new Error("AddBossPowerUp precisa de um id de Power-up (texto não vazio).")
+    }
+    if (!state.bossPowerUpIdsThisRound.includes(powerUpId)){
+        state.bossPowerUpIdsThisRound.push(powerUpId)
+    }
+    return state.bossPowerUpIdsThisRound.length
 }
 
-export function resetPowerupsUsedAgainstBoss(){
-    state.powerupsUsedAgainstBossThisRound = 0
+export function getBossPowerUpCount(){
+    return state.bossPowerUpIdsThisRound.length
+}
+
+export function resetBossPowerUpIds(){
+    state.bossPowerUpIdsThisRound = []
 }
 
 export function setBossShieldBroken(value){
