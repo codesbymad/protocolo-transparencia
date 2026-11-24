@@ -24,6 +24,7 @@ function defineCharacter({id, name, attributes, ability}){
     })
 }
 
+
 const CHARACTERS = Object.freeze([
     defineCharacter({
         id: "designer-etico",
@@ -41,8 +42,8 @@ const CHARACTERS = Object.freeze([
     }),
 
     defineCharacter({
-        id: "pesquisador-usuario",
-        name: "Pesquisador de Usuário",
+        id: "pesquisadora-usuario",
+        name: "Pesquisadora de Usuários",
         attributes: {
             [ATTRIBUTE.LOGIC]: 1,
             [ATTRIBUTE.EMPATHY]: 3,
@@ -50,7 +51,7 @@ const CHARACTERS = Object.freeze([
         },
         ability: {
             name: "Escuta Ativa",
-            description: "Concede +1 ao primeiro ataque da equipe em cada combate. Uma vez por combate, mesmo com mais de um Pesquisador.",
+            description: "Concede +1 ao primeiro ataque da equipe em cada combate. Uma vez por combate, mesmo com mais de uma Pesquisadora.",
             usage: ABILITY_USAGE.ONCE_PER_COMBAT_TEAM
         },
     }),
@@ -71,8 +72,8 @@ const CHARACTERS = Object.freeze([
     }),
 
     defineCharacter({
-        id: "mediadora",
-        name: "Mediadora",
+        id: "mediador",
+        name: "Mediador",
         attributes: {
             [ATTRIBUTE.LOGIC]: 1,
             [ATTRIBUTE.EMPATHY]: 2,
@@ -85,6 +86,7 @@ const CHARACTERS = Object.freeze([
         },
     }),
 ])
+
 
 export function getAllCharacters(){
     return CHARACTERS
