@@ -66,6 +66,34 @@ function createTestMaze() {
     });
 }
 
+function createSpawnAccessTestMaze() {
+    const baseMaze = createMaze({
+        nodes: [
+            { id: "SPAWN", row: 10, col: 10 },
+            { id: "ENTRY_A", row: 9, col: 10, zoneOrder: 5 },
+            { id: "ENTRY_B", row: 10, col: 11, zoneOrder: 5 },
+            { id: "ENTRY_C", row: 11, col: 10, zoneOrder: 5 },
+            { id: "LOCKED_A", row: 8, col: 10, zoneOrder: 5 },
+        ],
+        connections: [
+            { from: "SPAWN", to: "ENTRY_A" },
+            { from: "SPAWN", to: "ENTRY_B" },
+            { from: "SPAWN", to: "ENTRY_C" },
+            { from: "ENTRY_A", to: "LOCKED_A" },
+        ],
+    });
+
+    return {
+        ...baseMaze,
+        spawnId: "SPAWN",
+        specialConnections: [
+            { from: "SPAWN", to: "ENTRY_A", type: "spawn_access" },
+            { from: "SPAWN", to: "ENTRY_B", type: "spawn_access" },
+            { from: "SPAWN", to: "ENTRY_C", type: "spawn_access" },
+        ],
+    };
+}
+
 
 const maze = createTestMaze();
 
@@ -258,6 +286,44 @@ test("rola D6 ao iniciar movimento em bifurcação", () => {
     assert.equal(result.steps, 2);
     assert.equal(result.destination, "D");
     assert.equal(pendingForcedRolls(), 0);
+});
+
+test("permite acessar as três saídas especiais do SPAWN", () => {
+    const spawnMaze = createSpawnAccessTestMaze();
+
+    setInitialPosition(spawnMaze, "SPAWN");
+    beginMovement(spawnMaze);
+
+    const result = getMovementOptions(spawnMaze);
+
+    assert.equal(result.ok, true);
+
+    assert.deepEqual(
+        result.options.map((node) => node.id).sort(),
+        ["ENTRY_A", "ENTRY_B", "ENTRY_C"]
+    );
+});
+
+test("não permite avançar de uma saída especial para outra casa bloqueada", () => {
+    const spawnMaze = createSpawnAccessTestMaze();
+
+    setInitialPosition(spawnMaze, "SPAWN");
+    beginMovement(spawnMaze);
+
+    forceNextRolls([2]);
+
+    const result = movePawn(
+        spawnMaze,
+        ["SPAWN", "ENTRY_A", "LOCKED_A"]
+    );
+
+    assert.equal(result.ok, false);
+    assert.equal(result.reason, MOVEMENT_BLOCK.BLOCKED_ZONE);
+
+    assert.deepEqual(getState().pawn.position, {
+        row: 10,
+        col: 10,
+    });
 });
 
 test("não consome D6 quando o caminho é inválido", () => {

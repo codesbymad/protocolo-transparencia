@@ -264,13 +264,11 @@ export function getReachableNodes(
 
             menoresDistancias.set(vizinhoId, novosPassos);
 
-            const resultado = {
+            alcancaveis.push({
                 node: proximo,
                 steps: novosPassos,
                 path: novoCaminho,
-            };
-
-            alcancaveis.push(resultado);
+            });
 
             fila.push({
                 nodeId: vizinhoId,

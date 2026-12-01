@@ -61,15 +61,32 @@
 
     <main>
 
-  <div class="mesa">
+<section
+  id="setup-screen"
+  class="setup-screen"
+  aria-label="Preparação da partida">
+</section>
+
+  <div class="mesa" id="game-screen" hidden>
     <div class="area-principal">
-      <figure class="tabuleiro">
+
+    <figure class="tabuleiro">
         <img
-          src="assets/board/tabuleiro.jpeg"
-          width="1024"
-          height="1024"
-          alt="Tabuleiro do Protocolo Transparência">
-      </figure>
+            src="assets/board/tabuleiro.jpeg"
+            width="1024"
+            height="1024"
+            alt="Tabuleiro do Protocolo Transparência">
+
+        <div
+            id="pawn-marker"
+            class="pawn-marker"
+            aria-label="Posição atual do peão"
+            role="img"
+            hidden>
+            <span>●</span>
+        </div>
+    </figure>
+
 
       <section class="placa confianca" aria-label="Confiança">
         <h2>Confiança</h2>
@@ -137,7 +154,7 @@
   </div>
 
 
-      <section class="acervo" aria-label="Acervo completo de cartas">
+      <section class="acervo" id="game-collection" aria-label="Acervo completo de cartas" hidden>
         <section class="categoria categoria-personagens">
           <h2>Personagens</h2>
           <div class="cartas">
@@ -172,4 +189,5 @@
     </main>
   </div>
 </body>
+<script type="module" src="./js/main.js"></script>
 </html>
