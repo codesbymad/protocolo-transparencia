@@ -1,1 +1,193 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#657b87">
+  <title>Protocolo Transparência</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="sprite-defs" aria-hidden="true" focusable="false">
+    <symbol id="coracao" viewBox="-1 -1 12 10">
+      <g fill="#e4252e" shape-rendering="crispEdges">
+        <rect x="2" y="0" width="2" height="1"/>
+        <rect x="6" y="0" width="2" height="1"/>
+        <rect x="1" y="1" width="8" height="1"/>
+        <rect x="0" y="2" width="10" height="2"/>
+        <rect x="1" y="4" width="8" height="1"/>
+        <rect x="2" y="5" width="6" height="1"/>
+        <rect x="3" y="6" width="4" height="1"/>
+        <rect x="4" y="7" width="2" height="1"/>
+      </g>
+    </symbol>
+
+    <symbol id="chave" viewBox="-1 -1 14 15">
+      <g fill="#f0c43a" shape-rendering="crispEdges">
+        <rect x="3" y="0" width="4" height="1"/>
+        <rect x="2" y="1" width="1" height="1"/>
+        <rect x="7" y="1" width="1" height="1"/>
+        <rect x="1" y="2" width="1" height="2"/>
+        <rect x="4" y="2" width="2" height="2"/>
+        <rect x="8" y="2" width="1" height="2"/>
+        <rect x="2" y="4" width="1" height="1"/>
+        <rect x="7" y="4" width="1" height="1"/>
+        <rect x="3" y="5" width="4" height="1"/>
+        <rect x="4" y="6" width="2" height="1"/>
+        <rect x="2" y="7" width="6" height="1"/>
+        <rect x="4" y="8" width="2" height="1"/>
+        <rect x="2" y="9" width="4" height="1"/>
+        <rect x="4" y="10" width="2" height="1"/>
+        <rect x="2" y="11" width="4" height="1"/>
+        <rect x="4" y="12" width="2" height="1"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <div class="jogo">
+    <header class="cabecalho">
+      <div class="placa placa-titulo">
+        <h1>
+          <span>Protocolo</span>
+          <span>Transparência</span>
+        </h1>
+      </div>
+    </header>
+
+    <main>
+
+<section
+  id="setup-screen"
+  class="setup-screen"
+  aria-label="Preparação da partida">
+</section>
+
+  <div class="mesa" id="game-screen" hidden>
+    <div class="area-principal">
+
+    <figure class="tabuleiro">
+        <img
+            src="assets/board/tabuleiro.jpeg"
+            width="1024"
+            height="1024"
+            alt="Tabuleiro do Protocolo Transparência">
+
+        <div
+            id="pawn-marker"
+            class="pawn-marker"
+            aria-label="Posição atual do peão"
+            role="img"
+            hidden>
+            <span>●</span>
+        </div>
+    </figure>
+
+
+      <section class="placa confianca" aria-label="Confiança">
+        <h2>Confiança</h2>
+        <div class="coracoes" aria-label="8 pontos de confiança">
+          <svg class="coracao"><use href="#coracao"/></svg>
+          <svg class="coracao"><use href="#coracao"/></svg>
+          <svg class="coracao"><use href="#coracao"/></svg>
+          <svg class="coracao"><use href="#coracao"/></svg>
+          <svg class="coracao"><use href="#coracao"/></svg>
+          <svg class="coracao"><use href="#coracao"/></svg>
+          <svg class="coracao"><use href="#coracao"/></svg>
+          <svg class="coracao"><use href="#coracao"/></svg>
+          <span class="vezes">×8</span>
+        </div>
+      </section>
+    </div>
+
+    <aside class="painel" aria-label="Painel do jogo">
+      <section class="placa placa-titulo">
+        <h1>
+          <span>Protocolo</span>
+          <span>Transparência</span>
+        </h1>
+      </section>
+
+      <section class="resumos">
+        <article class="resumo">
+          <h2>Personagens</h2>
+          <img src="assets/characters/cards/designer-etico.jpeg"
+              alt="Carta representativa dos personagens">
+        </article>
+
+        <article class="resumo">
+          <h2>Inimigos</h2>
+          <img src="assets/enemies/leviata-aversao-perda.jpeg"
+              alt="Carta representativa dos inimigos">
+        </article>
+
+        <article class="resumo">
+          <h2>Power-ups</h2>
+          <img src="assets/powerups/cards/lupa-transparencia.png"
+              alt="Carta representativa dos power-ups">
+        </article>
+      </section>
+
+      <section class="indicador">
+        <h2>Chaves</h2>
+        <div class="placa par-chaves">
+          <svg class="chave"><use href="#chave"/></svg>
+          <svg class="chave"><use href="#chave"/></svg>
+        </div>
+      </section>
+
+      <section class="indicador">
+        <h2>Contador de rodadas</h2>
+        <ol class="placa lista-rodadas">
+          <li>1</li>
+          <li>2</li>
+          <li>3</li>
+          <li>4</li>
+          <li>5</li>
+        </ol>
+      </section>
+    </aside>
+  </div>
+
+
+      <section class="acervo" id="game-collection" aria-label="Acervo completo de cartas" hidden>
+        <section class="categoria categoria-personagens">
+          <h2>Personagens</h2>
+          <div class="cartas">
+            <img src="assets/characters/cards/designer-etico.jpeg" alt="Carta Designer Ético">
+            <img src="assets/characters/cards/pesquisadora.jpeg" alt="Carta Pesquisadora">
+            <img src="assets/characters/cards/desenvolvedora.jpeg" alt="Carta Desenvolvedora">
+            <img src="assets/characters/cards/mediador.jpeg" alt="Carta Mediador">
+          </div>
+        </section>
+
+        <section class="categoria categoria-inimigos">
+          <h2>Inimigos</h2>
+          <div class="cartas">
+            <img src="assets/enemies/ogro-popup.jpeg" alt="Carta Ogro do Pop-up Agarrado">
+            <img src="assets/enemies/espectro-taxa.jpeg" alt="Carta Espectro da Taxa Surpresa">
+            <img src="assets/enemies/leviata-aversao-perda.jpeg" alt="Carta Leviatã da Aversão à Perda">
+          </div>
+        </section>
+
+        <section class="categoria categoria-powerups">
+          <h2>Power-ups</h2>
+          <div class="cartas">
+            <img src="assets/powerups/cards/lupa-transparencia.png" alt="Carta Lupa da Transparência">
+            <img src="assets/powerups/cards/modo-leitor.png" alt="Carta Modo Leitor">
+            <img src="assets/powerups/cards/checklist-etico.png" alt="Carta Checklist Ético">
+            <img src="assets/powerups/cards/print-evidencia.png" alt="Carta Print Evidência">
+            <img src="assets/powerups/cards/botao-cancelar-facil.png" alt="Carta Botão de Cancelar Fácil">
+            <img src="assets/powerups/cards/central-ajuda-humana.png" alt="Carta Central de Ajuda Humana">
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+<script type="module" src="./js/main.js"></script>
+</html>

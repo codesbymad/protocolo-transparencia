@@ -176,6 +176,7 @@ function moveForward() {
     }
 }
 
+
 export function endTurn() {
     if (isGameOver()) {
         return blocked(ROUND_BLOCK.GAME_OVER)
@@ -183,6 +184,10 @@ export function endTurn() {
 
     if (getPendingRoll() !== null) {
         return blocked(ROUND_BLOCK.ROLL_OPEN)
+    }
+
+    if (getState().turn.phase !== PHASE.END) {
+        return blocked(ROUND_BLOCK.PHASE_ORDER)
     }
 
     const current = getCurrentPlayer()
@@ -195,7 +200,6 @@ export function endTurn() {
 
     clearActiveEffects()
     setTurnsCompleted(getState().turn.turnsCompleted + 1)
-    setPhase(PHASE.END)
 
     return {
         ok: true,
@@ -203,6 +207,7 @@ export function endTurn() {
         ...moveForward()
     }
 }
+
 
 export function endRound() {
     if (isGameOver()) {

@@ -161,7 +161,9 @@ export function hasActiveChallenge(order) {
 
 export function getRollTest(order) {
     const zone = getZoneDefinition(order)
-    return zone && zone.challenge.type === CHALLENGE_TYPE.ROLL_TEST ? zone.challenge : null
+    return zone && zone.challenge.type === CHALLENGE_TYPE.ROLL_TEST
+        ? zone.challenge
+        : null
 }
 
 export function isRollTestFailure(order, value) {

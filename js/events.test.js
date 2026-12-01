@@ -304,9 +304,14 @@ check("Termos de Uso com 2: o próximo jogador perde o turno", pick(terms, ["ok"
 })
 check("Termos de Uso: efeito guardado no estado e Zona 4 concluída", [getState().turn.skipNextTurn, zone4Done()], [true, true])
 check("Termos de Uso não é um teste: sem perda de Confiança nem Gestão de Crise", [trust(), isAbilityAvailable("p3"), hasOpenRoll()], [8, true, false])
+setPhase(PHASE.END)
+
 let turnResult = endTurn()
-check("integração com rounds.js: o jogador seguinte é pulado", [turnResult.endedPlayerId, turnResult.skippedPlayerIds, turnResult.currentPlayerId],
-    ["p1", ["p2"], "p3"])
+check("integração com rounds.js: o jogador seguinte é pulado", [
+    turnResult.endedPlayerId,
+    turnResult.skippedPlayerIds,
+    turnResult.currentPlayerId
+], ["p1", ["p2"], "p3"])
 
 for (const [second, skip] of [[1, true], [2, true], [3, true], [4, false], [5, false], [6, false]]) {
     newGame(); readyEvent("p2")
