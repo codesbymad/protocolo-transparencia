@@ -985,27 +985,31 @@ h2 {
 
     transform: translate(-50%, -50%);
 
-    display: grid;
-    place-items: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-    width: clamp(18px, 2.5%, 34px);
-    aspect-ratio: 1;
+    width: clamp(30px, 4%, 46px);
+    height: clamp(30px, 4%, 46px);
 
-    color: #fff;
-    background: #d83227;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
 
-    border: 3px solid #1a140f;
-    border-radius: 50%;
-
-    box-shadow:
-        2px 2px 0 rgba(24, 18, 14, 0.55),
-        inset 0 0 0 2px #f4e6c6;
-
-    font-family: Arial, sans-serif;
-    font-size: clamp(10px, 1.2vw, 16px);
-    line-height: 1;
-
+    overflow: visible;
     pointer-events: none;
+}
+
+.pawn-character-sprite {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
 }
 
 /* Tablets e celulares */
@@ -1018,4 +1022,603 @@ h2 {
     .tabuleiro img {
         max-height: none;
     }
+}
+
+
+/* =========================================
+   ARENA DE BATALHA
+   ========================================= */
+
+.battle-screen {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    min-width: 0;
+    min-height: min(75vh, 720px);
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+
+    background:
+        radial-gradient(ellipse at 50% 65%, #a9b9a3 0%, #758d82 48%, #526b68 100%);
+    border: 4px solid var(--moldura);
+    box-shadow:
+        inset 0 0 0 3px #b5a17a,
+        inset 0 0 0 6px var(--moldura),
+        5px 5px 0 var(--sombra);
+}
+
+.battle-screen[hidden] {
+    display: none;
+}
+
+.battle-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px;
+
+    background: var(--pergaminho);
+    border: 3px solid var(--moldura);
+    box-shadow: 3px 3px 0 var(--sombra);
+}
+
+.battle-header h2 {
+    margin: 0;
+    font-size: clamp(8px, 1vw, 12px);
+}
+
+.battle-enemy-life {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px;
+    background: var(--pergaminho-claro);
+    border: 2px solid var(--moldura);
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+.battle-arena {
+    position: relative;
+    flex: 1;
+    min-height: 260px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(ellipse at 50% 85%, rgba(25, 35, 29, 0.35), transparent 48%);
+}
+
+.battle-enemy-sprite {
+    display: block;
+    width: min(75%, 480px);
+    height: min(48vh, 440px);
+    object-fit: contain;
+    image-rendering: auto;
+    filter: drop-shadow(5px 8px 0 rgba(0, 0, 0, 0.25));
+}
+
+.battle-message {
+    padding: 14px;
+    min-height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--pergaminho);
+    border: 3px solid var(--moldura);
+    box-shadow: 3px 3px 0 var(--sombra);
+
+    font-size: 9px;
+    line-height: 2;
+    text-align: center;
+}
+
+.battle-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.battle-actions button {
+    min-width: 130px;
+    padding: 13px 15px;
+
+    color: var(--tinta);
+    background: var(--pergaminho);
+    border: 3px solid var(--moldura);
+    box-shadow: 3px 3px 0 var(--sombra);
+
+    font-family: var(--fonte);
+    font-size: 8px;
+    line-height: 1.8;
+    cursor: pointer;
+}
+
+.battle-actions button:hover:not(:disabled) {
+    background: var(--pergaminho-claro);
+    transform: translateY(-2px);
+}
+
+.battle-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+    .battle-screen {
+        min-height: 65vh;
+        padding: 12px;
+    }
+
+    .battle-enemy-sprite {
+        width: 85%;
+        height: 38vh;
+    }
+
+    .battle-actions button {
+        flex: 1 1 100%;
+    }
+}
+
+/* =========================================
+   CENTRAL DA EQUIPE
+   ========================================= */
+
+.team-companion-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+}
+
+.team-companion-panel h2 {
+    margin-bottom: 0;
+}
+
+.team-members {
+    border-bottom: 2px solid var(--moldura);
+    padding-bottom: 8px;
+}
+
+.team-members .active-player-list {
+    padding-left: 18px;
+}
+
+.team-members .jogador-atual {
+    color: #8b2d20;
+    font-weight: bold;
+}
+
+.team-hand h3,
+.team-suggestion h3 {
+    margin: 0 0 9px;
+    font-size: 9px;
+    line-height: 1.7;
+}
+
+.powerup-hand-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.powerup-card-visual {
+    width: min(105px, 42%);
+    min-width: 0;
+    border: 2px solid var(--moldura);
+    background: var(--pergaminho);
+    padding: 3px;
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+.powerup-card-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.empty-hand,
+.team-suggestion-text {
+    margin: 0;
+    font-size: 8px;
+    line-height: 1.9;
+}
+
+.team-suggestion {
+    padding-top: 9px;
+    border-top: 2px solid var(--moldura);
+}
+
+/* =========================================
+   MARCADORES DE CASAS DISPONÍVEIS
+   ========================================= */
+
+.movement-markers {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.movement-marker {
+    position: absolute;
+    transform: translate(-50%, -50%);
+
+    width: 16px;
+    height: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+
+    background: #20a85a;
+    box-shadow:
+        0 0 0 1px #155c35,
+        0 0 6px rgba(32, 168, 90, 0.85);
+
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 8px;
+    font-weight: bold;
+
+    cursor: pointer;
+    pointer-events: auto;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.movement-marker:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+    background: #138542;
+}
+
+.movement-marker:focus-visible {
+    outline: 2px solid #ffdf45;
+    outline-offset: 3px;
+}
+
+.movement-marker:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    filter: grayscale(0.5);
+}
+
+/* Painel de turno flutuante sobre o tabuleiro */
+.tabuleiro {
+    position: relative;
+}
+
+.tabuleiro > #turn-controls {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 20;
+
+    width: min(280px, calc(100% - 32px));
+    max-height: 70%;
+    overflow-y: auto;
+
+    padding: 14px;
+    box-sizing: border-box;
+
+    background: #f4f1e8;
+    border: 3px solid #35234a;
+    border-radius: 8px;
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
+}
+
+.movement-die {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: center;
+    align-self: center;
+    position: relative;
+    z-index: 10;
+    width: 76px;
+    min-height: 76px;
+    padding: 8px;
+    font-size: 15px;
+    line-height: 1.4;
+    border: 2px solid var(--moldura);
+    border-radius: 10px;
+    background: var(--pergaminho-claro);
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--moldura);
+}
+
+.movement-die[hidden] {
+    display: none;
+}
+
+.movement-die:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+.movement-die.rolling {
+    animation: movement-die-roll 650ms ease-in-out;
+}
+
+@keyframes movement-die-roll {
+    0% { transform: rotate(0deg) scale(1); }
+    25% { transform: rotate(90deg) scale(1.2); }
+    50% { transform: rotate(180deg) scale(0.9); }
+    75% { transform: rotate(270deg) scale(1.15); }
+    100% { transform: rotate(360deg) scale(1); }
+}
+
+/* Posicionamento separado da Confiança e do dado */
+.area-principal > .confianca {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: start;
+    justify-self: stretch;
+}
+
+.area-principal > .movement-die {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: end;
+    justify-self: center;
+
+    position: relative;
+    margin: 0 0 28px;
+
+    width: 82px;
+    min-height: 82px;
+    z-index: 10;
+}
+
+/* Em telas estreitas, o dado fica abaixo do tabuleiro */
+@media (max-width: 700px) {
+    .area-principal > .movement-die {
+        align-self: center;
+        margin: 0;
+    }
+}
+
+.turn-controls.movement-turn-controls {
+    top: 12px;
+    left: 12px;
+    right: auto;
+    bottom: auto;
+    transform: none;
+    width: min(230px, 35%);
+    max-height: 35%;
+    overflow: auto;
+}
+
+@media (max-width: 700px) {
+    .turn-controls.movement-turn-controls {
+        width: min(90%, 280px);
+        max-height: 30%;
+    }
+}
+
+/* Modal de turno compacto e independente do tabuleiro */
+.area-principal {
+    position: relative;
+}
+
+.area-principal > #turn-controls {
+    position: absolute;
+    z-index: 30;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: min(680px, calc(100% - 32px));
+    max-height: min(42vh, 310px);
+    overflow-y: auto;
+
+    padding: 12px 20px;
+    gap: 5px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--pergaminho);
+    border: 3px solid var(--moldura);
+    box-shadow: 4px 4px 0 var(--sombra);
+}
+
+.area-principal > #turn-controls h2 {
+    margin: 0 0 4px;
+}
+
+.area-principal > #turn-controls p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+.area-principal > #turn-controls .turn-button {
+    width: auto;
+    min-width: 180px;
+    margin-top: 5px;
+}
+
+.area-principal > #turn-controls .movement-die {
+    position: relative;
+    align-self: center;
+    margin: 6px auto;
+}
+
+@media (max-width: 700px) {
+    .area-principal > #turn-controls {
+        width: calc(100% - 16px);
+        max-height: 55vh;
+        padding: 10px;
+    }
+}
+
+/* =========================================
+   AVISO DE MOVIMENTAÇÃO — COMPACTO E SUAVE
+   ========================================= */
+
+.area-principal > #turn-controls.movement-turn-controls {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    transform: translateX(-50%);
+
+    width: max-content;
+    max-width: min(360px, calc(100% - 24px));
+    max-height: none;
+    overflow: visible;
+
+    padding: 9px 14px;
+    gap: 5px;
+
+    background: rgba(244, 230, 198, 0.94);
+    border: 2px solid rgba(26, 20, 15, 0.75);
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(24, 18, 14, 0.18);
+
+    z-index: 4;
+    pointer-events: none;
+}
+
+.area-principal > #turn-controls.movement-turn-controls h2 {
+    margin: 0;
+    font-size: 8px;
+}
+
+.area-principal > #turn-controls.movement-turn-controls p {
+    margin: 0;
+    font-size: 7px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .area-principal > #turn-controls.movement-turn-controls {
+        top: 6px;
+        max-width: calc(100% - 12px);
+        padding: 7px 9px;
+    }
+}
+
+/* Aviso de movimentação compacto */
+.area-principal > #turn-controls.movement-turn-controls {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: max-content;
+    max-width: min(340px, calc(100% - 24px));
+    padding: 8px 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(244, 230, 198, 0.92);
+    border: 2px solid rgba(26, 20, 15, 0.65);
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(24, 18, 14, 0.15);
+
+    z-index: 4;
+    pointer-events: none;
+}
+
+.area-principal > #turn-controls.movement-turn-controls h2 {
+    display: none;
+}
+
+.area-principal > #turn-controls.movement-turn-controls p {
+    margin: 0;
+    font-size: 7px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .area-principal > #turn-controls.movement-turn-controls {
+        top: 6px;
+        max-width: calc(100% - 12px);
+        padding: 6px 8px;
+    }
+}
+
+.zone1-challenge-modal {
+    gap: 12px;
+    text-align: center;
+}
+
+.zone1-challenge-modal .zone1-dice-result {
+    font-size: 32px;
+    padding: 12px 24px;
+    background: var(--pergaminho-claro);
+    border: 3px solid var(--moldura);
+    box-shadow: 3px 3px 0 var(--sombra);
+}
+
+.zone1-challenge-modal .turn-feedback:empty {
+    display: none;
+}
+
+.zone1-challenge-modal {
+    gap: 12px;
+    text-align: center;
+}
+
+.zone1-dice-result {
+    font-size: 32px;
+    padding: 12px 24px;
+    background: var(--pergaminho-claro);
+    border: 3px solid var(--moldura);
+    box-shadow: 3px 3px 0 var(--sombra);
+}
+
+#turn-controls {
+    width: min(320px, calc(100% - 24px));
+    max-width: 320px;
+    box-sizing: border-box;
+}
+
+/* Cartas de eventos da Zona 4 */
+.event-card-image {
+    display: block;
+    width: min(100%, 280px);
+    max-height: 38vh;
+    height: auto;
+    object-fit: contain;
+    margin: 8px auto;
+    image-rendering: auto;
+}
+
+/* Zona 4: painel compacto, sem rolagem */
+.area-principal > #turn-controls:not(.movement-turn-controls) {
+    max-height: 78vh;
+    overflow: hidden;
+    padding: 8px 14px;
+    gap: 4px;
+}
+
+/* Carta de evento adaptada ao painel */
+.event-card-image {
+    width: min(100%, 220px);
+    max-height: 28vh;
+    margin: 4px auto;
 }

@@ -109,7 +109,6 @@ function computeAttack(roll) {
 function defeatEnemy(enemyId) {
     const zone = getZoneForEnemy(enemyId)
     setEnemyLife(enemyId, 0)
-    endCombat()
 
     let zoneCompleted = false
     if (zone !== null) {
@@ -119,7 +118,12 @@ function defeatEnemy(enemyId) {
 
     const keyGranted = grantsKey(enemyId)
     if (keyGranted) addKey()
-    return { keyGranted, zoneCompleted, finalBossDefeated: isFinalBoss(enemyId) }
+
+    const finalBossDefeated = isFinalBoss(enemyId)
+
+    endCombat()
+
+    return { keyGranted, zoneCompleted, finalBossDefeated }
 }
 
 function makeAttackHandler() {

@@ -273,7 +273,7 @@ test("movimenta a partir de corredor sem consumir D6", () => {
     assert.equal(pendingForcedRolls(), 1);
 });
 
-test("rola D6 ao iniciar movimento em bifurcação", () => {
+test("permite escolher um caminho na bifurcação sem rolar D6", () => {
     startMovementAt("J");
 
     forceNextRolls([2]);
@@ -281,11 +281,34 @@ test("rola D6 ao iniciar movimento em bifurcação", () => {
     const result = movePawn(maze, ["J", "A", "D"]);
 
     assert.equal(result.ok, true);
-    assert.equal(result.rolledDice, true);
-    assert.equal(result.diceValue, 2);
+    assert.equal(result.rolledDice, false);
+    assert.equal(result.diceValue, null);
     assert.equal(result.steps, 2);
     assert.equal(result.destination, "D");
-    assert.equal(pendingForcedRolls(), 0);
+    assert.equal(pendingForcedRolls(), 1);
+});
+
+test("permite continuar o movimento casa por casa sem D6", () => {
+    startMovementAt("J");
+
+    forceNextRolls([2]);
+
+    const firstStep = movePawn(maze, ["J", "A"]);
+
+    assert.equal(firstStep.ok, true);
+    assert.equal(firstStep.destination, "A");
+    assert.equal(firstStep.rolledDice, false);
+    assert.equal(firstStep.diceValue, null);
+
+    const secondStep = movePawn(maze, ["A", "D"]);
+
+    assert.equal(secondStep.ok, true);
+    assert.equal(secondStep.destination, "D");
+    assert.equal(secondStep.rolledDice, false);
+    assert.equal(secondStep.diceValue, null);
+    assert.equal(secondStep.steps, 1);
+
+    assert.equal(pendingForcedRolls(), 1);
 });
 
 test("permite acessar as três saídas especiais do SPAWN", () => {
@@ -369,20 +392,20 @@ test("permite parar em uma bifurcação", () => {
     assert.equal(result.rolledDice, false);
 });
 
-test("não permite ultrapassar o resultado do D6", () => {
+test("permite percorrer o caminho sem limite de D6", () => {
     startMovementAt("J");
 
     forceNextRolls([1]);
 
     const result = movePawn(maze, ["J", "A", "D"]);
 
-    assert.equal(result.ok, false);
-    assert.equal(result.reason, MOVEMENT_BLOCK.TOO_FAR);
-    assert.deepEqual(getState().pawn.position, {
-        row: 0,
-        col: 0,
-    });
-    assert.equal(pendingForcedRolls(), 0);
+    assert.equal(result.ok, true);
+    assert.equal(result.destination, "D");
+    assert.equal(result.steps, 2);
+    assert.equal(result.rolledDice, false);
+    assert.equal(result.diceValue, null);
+
+    assert.equal(pendingForcedRolls(), 1);
 });
 
 test("não permite caminho que começa em outra casa", () => {

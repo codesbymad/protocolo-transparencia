@@ -27,6 +27,12 @@
       </g>
     </symbol>
 
+    <symbol id="coracao-vazio" viewBox="-1 -1 12 10">
+      <g fill="none" stroke="#000000" stroke-width="1" shape-rendering="crispEdges">
+        <path d="M2 0 H4 V1 H6 V0 H8 V1 H9 V2 H10 V4 H9 V5 H8 V6 H7 V7 H6 V8 H4 V7 H3 V6 H2 V5 H1 V4 H0 V2 H1 V1 H2 Z"/>
+      </g>
+    </symbol>
+
     <symbol id="chave" viewBox="-1 -1 14 15">
       <g fill="#f0c43a" shape-rendering="crispEdges">
         <rect x="3" y="0" width="4" height="1"/>
@@ -78,14 +84,63 @@
             alt="Tabuleiro do Protocolo Transparência">
 
         <div
-            id="pawn-marker"
-            class="pawn-marker"
-            aria-label="Posição atual do peão"
-            role="img"
-            hidden>
-            <span>●</span>
-        </div>
+        id="movement-markers"
+        class="movement-markers"
+        aria-label="Casas disponíveis para movimentação">
+    </div>
+
+    <div
+        id="pawn-marker"
+        class="pawn-marker"
+        aria-label="Posição atual do peão"
+        role="img"
+        hidden>
+    </div>
     </figure>
+
+    <button
+        id="movement-die"
+        class="movement-die"
+        type="button"
+        hidden
+        aria-label="Rolar dado de movimentação">
+        🎲
+    </button>
+
+      <section
+        id="battle-screen"
+        class="battle-screen"
+        aria-label="Arena de batalha"
+        hidden>
+
+        <header class="battle-header">
+          <h2 id="battle-enemy-name">Combate</h2>
+          <div class="battle-enemy-life">
+            <span>Vida</span>
+            <span id="battle-enemy-life">0</span>
+          </div>
+        </header>
+
+        <div class="battle-arena">
+          <img
+            id="battle-enemy-sprite"
+            class="battle-enemy-sprite"
+            src=""
+            alt="Inimigo em combate">
+        </div>
+
+        <div
+          id="battle-message"
+          class="battle-message"
+          aria-live="polite">
+          Prepare-se para a batalha!
+        </div>
+
+        <div
+          id="battle-actions"
+          class="battle-actions">
+        </div>
+      </section>
 
 
       <section class="placa confianca" aria-label="Confiança">
@@ -112,26 +167,6 @@
         </h1>
       </section>
 
-      <section class="resumos">
-        <article class="resumo">
-          <h2>Personagens</h2>
-          <img src="assets/characters/cards/designer-etico.jpeg"
-              alt="Carta representativa dos personagens">
-        </article>
-
-        <article class="resumo">
-          <h2>Inimigos</h2>
-          <img src="assets/enemies/leviata-aversao-perda.jpeg"
-              alt="Carta representativa dos inimigos">
-        </article>
-
-        <article class="resumo">
-          <h2>Power-ups</h2>
-          <img src="assets/powerups/cards/lupa-transparencia.png"
-              alt="Carta representativa dos power-ups">
-        </article>
-      </section>
-
       <section class="indicador">
         <h2>Chaves</h2>
         <div class="placa par-chaves">
@@ -153,39 +188,6 @@
     </aside>
   </div>
 
-
-      <section class="acervo" id="game-collection" aria-label="Acervo completo de cartas" hidden>
-        <section class="categoria categoria-personagens">
-          <h2>Personagens</h2>
-          <div class="cartas">
-            <img src="assets/characters/cards/designer-etico.jpeg" alt="Carta Designer Ético">
-            <img src="assets/characters/cards/pesquisadora.jpeg" alt="Carta Pesquisadora">
-            <img src="assets/characters/cards/desenvolvedora.jpeg" alt="Carta Desenvolvedora">
-            <img src="assets/characters/cards/mediador.jpeg" alt="Carta Mediador">
-          </div>
-        </section>
-
-        <section class="categoria categoria-inimigos">
-          <h2>Inimigos</h2>
-          <div class="cartas">
-            <img src="assets/enemies/ogro-popup.jpeg" alt="Carta Ogro do Pop-up Agarrado">
-            <img src="assets/enemies/espectro-taxa.jpeg" alt="Carta Espectro da Taxa Surpresa">
-            <img src="assets/enemies/leviata-aversao-perda.jpeg" alt="Carta Leviatã da Aversão à Perda">
-          </div>
-        </section>
-
-        <section class="categoria categoria-powerups">
-          <h2>Power-ups</h2>
-          <div class="cartas">
-            <img src="assets/powerups/cards/lupa-transparencia.png" alt="Carta Lupa da Transparência">
-            <img src="assets/powerups/cards/modo-leitor.png" alt="Carta Modo Leitor">
-            <img src="assets/powerups/cards/checklist-etico.png" alt="Carta Checklist Ético">
-            <img src="assets/powerups/cards/print-evidencia.png" alt="Carta Print Evidência">
-            <img src="assets/powerups/cards/botao-cancelar-facil.png" alt="Carta Botão de Cancelar Fácil">
-            <img src="assets/powerups/cards/central-ajuda-humana.png" alt="Carta Central de Ajuda Humana">
-          </div>
-        </section>
-      </section>
     </main>
   </div>
 </body>

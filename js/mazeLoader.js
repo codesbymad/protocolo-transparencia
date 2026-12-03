@@ -34,14 +34,18 @@ export async function loadMaze({ forceReload = false } = {}) {
         return maze;
     })();
 
+
     try {
-        return await loadingPromise;
+        const maze = await loadingPromise;
+        loadedMaze = maze;
+        return maze;
     } catch (error) {
         loadedMaze = null;
         throw error;
     } finally {
         loadingPromise = null;
     }
+
 }
 
 export function getLoadedMaze() {

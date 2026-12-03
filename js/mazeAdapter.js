@@ -13,6 +13,11 @@ function connectionKey(from, to) {
     return JSON.stringify([from, to].sort());
 }
 
+const CHALLENGE_POINT_IDS = new Set([
+    "H00303",
+    "H00384",
+]);
+
 export function adaptLogicalMaze(data) {
     if (!data || !Array.isArray(data.houses)) {
         throw new Error("Dados do labirinto inválidos: casas ausentes.");
@@ -57,6 +62,16 @@ export function adaptLogicalMaze(data) {
             ...(Number.isInteger(house.zoneOrder)
                 ? { zoneOrder: house.zoneOrder }
                 : {}),
+            ...(
+    typeof house.challengePoint === "boolean" ||
+    CHALLENGE_POINT_IDS.has(house.id)
+        ? {
+            challengePoint:
+                house.challengePoint === true ||
+                CHALLENGE_POINT_IDS.has(house.id),
+        }
+        : {}
+),
         };
     });
 

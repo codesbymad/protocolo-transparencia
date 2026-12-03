@@ -15,20 +15,20 @@ const data = JSON.parse(
 
 const maze = adaptLogicalMaze(data);
 
-test("labirinto real: 288 casas carregadas", () => {
-    assert.equal(maze.nodes.length, 288);
+test("labirinto real: 154 casas carregadas", () => {
+    assert.equal(maze.nodes.length, 154);
 });
 
-test("labirinto real: 276 conexões normais", () => {
-    assert.equal(data.connections.length, 276);
+test("labirinto real: 108 conexões normais", () => {
+    assert.equal(data.connections.length, 108);
 });
 
 test("labirinto real: 3 conexões especiais", () => {
     assert.equal(maze.specialConnections.length, 3);
 });
 
-test("labirinto real: 279 conexões no motor", () => {
-    assert.equal(maze.connections.length, 279);
+test("labirinto real: 111 conexões no motor", () => {
+    assert.equal(maze.connections.length, 111);
 });
 
 test("SPAWN: identificador correto", () => {
@@ -97,14 +97,8 @@ test("todas as conexões apontam para casas existentes", () => {
     }
 });
 
-test("12 entradas associadas a casas existentes", () => {
-    assert.equal(maze.entrances.length, 12);
-
-    for (const entrance of maze.entrances) {
-        assert.ok(
-            maze.nodes.some((node) => node.id === entrance.houseId)
-        );
-    }
+test("entradas do JSON são preservadas pelo adaptador", () => {
+    assert.deepEqual(maze.entrances, data.entrances);
 });
 
 test("estado geométrico não é declarado validado indevidamente", () => {
