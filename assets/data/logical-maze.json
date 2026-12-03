@@ -1,4465 +1,2219 @@
 {
-  "status": "logical_maze_candidate",
-  "spacing_px": 24.0,
-  "spacing_is_provisional": true,
-  "houses": [
-    {
-      "id": "H00000",
-      "x": 1003.0,
-      "y": 41.0,
-      "row": 41,
-      "col": 1003,
-      "type": "endpoint",
-      "component": "C6",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00001",
-      "x": 1008.0,
-      "y": 769.0,
-      "row": 769,
-      "col": 1008,
-      "type": "endpoint",
-      "component": "C3",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00002",
-      "x": 1020.0,
-      "y": 1019.0,
-      "row": 1019,
-      "col": 1020,
-      "type": "junction",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00003",
-      "x": 1021.0,
-      "y": 982.0,
-      "row": 982,
-      "col": 1021,
-      "type": "endpoint",
-      "component": "C3",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00004",
-      "x": 1096.0,
-      "y": 904.0,
-      "row": 904,
-      "col": 1096,
-      "type": "junction",
-      "component": "C3",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00005",
-      "x": 1145.0,
-      "y": 729.0,
-      "row": 729,
-      "col": 1145,
-      "type": "endpoint",
-      "component": "C4",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00006",
-      "x": 184.0,
-      "y": 401.0,
-      "row": 401,
-      "col": 184,
-      "type": "endpoint",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00007",
-      "x": 221.0,
-      "y": 823.0,
-      "row": 823,
-      "col": 221,
-      "type": "junction",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00008",
-      "x": 222.0,
-      "y": 680.0,
-      "row": 680,
-      "col": 222,
-      "type": "endpoint",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00009",
-      "x": 299.0,
-      "y": 835.0,
-      "row": 835,
-      "col": 299,
-      "type": "endpoint",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00010",
-      "x": 332.0,
-      "y": 560.0,
-      "row": 560,
-      "col": 332,
-      "type": "junction",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00011",
-      "x": 345.0,
-      "y": 1026.0,
-      "row": 1026,
-      "col": 345,
-      "type": "endpoint",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00012",
-      "x": 348.0,
-      "y": 1123.0,
-      "row": 1123,
-      "col": 348,
-      "type": "junction",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00013",
-      "x": 353.0,
-      "y": 1034.0,
-      "row": 1034,
-      "col": 353,
-      "type": "junction",
-      "component": "C2",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00014",
-      "x": 353.0,
-      "y": 1128.0,
-      "row": 1128,
-      "col": 353,
-      "type": "endpoint",
-      "component": "C2",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00015",
-      "x": 386.0,
-      "y": 83.0,
-      "row": 83,
-      "col": 386,
-      "type": "endpoint",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00016",
-      "x": 499.0,
-      "y": 1034.0,
-      "row": 1034,
-      "col": 499,
-      "type": "endpoint",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00017",
-      "x": 500.0,
-      "y": 562.0,
-      "row": 562,
-      "col": 500,
-      "type": "junction",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00018",
-      "x": 510.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 510,
-      "type": "junction",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00019",
-      "x": 578.0,
-      "y": 638.0,
-      "row": 638,
-      "col": 578,
-      "type": "endpoint",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00020",
-      "x": 603.0,
-      "y": 442.0,
-      "row": 442,
-      "col": 603,
-      "type": "junction",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00021",
-      "x": 605.0,
-      "y": 506.0,
-      "row": 506,
-      "col": 605,
-      "type": "junction",
-      "component": "C1",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00022",
-      "x": 613.0,
-      "y": 869.0,
-      "row": 869,
-      "col": 613,
-      "type": "endpoint",
-      "component": "C5",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00023",
-      "x": 622.0,
-      "y": 506.0,
-      "row": 506,
-      "col": 622,
-      "type": "junction",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00024",
-      "x": 625.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 625,
-      "type": "junction",
-      "component": "C5",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00025",
-      "x": 645.0,
-      "y": 538.0,
-      "row": 538,
-      "col": 645,
-      "type": "endpoint",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00026",
-      "x": 660.0,
-      "y": 859.0,
-      "row": 859,
-      "col": 660,
-      "type": "endpoint",
-      "component": "C9",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00027",
-      "x": 669.0,
-      "y": 616.0,
-      "row": 616,
-      "col": 669,
-      "type": "cycle_anchor",
-      "component": "C5",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00028",
-      "x": 670.0,
-      "y": 615.0,
-      "row": 615,
-      "col": 670,
-      "type": "endpoint",
-      "component": "C5",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00029",
-      "x": 670.0,
-      "y": 837.0,
-      "row": 837,
-      "col": 670,
-      "type": "endpoint",
-      "component": "C9",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00030",
-      "x": 704.0,
-      "y": 831.0,
-      "row": 831,
-      "col": 704,
-      "type": "endpoint",
-      "component": "C10",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00031",
-      "x": 725.0,
-      "y": 830.0,
-      "row": 830,
-      "col": 725,
-      "type": "endpoint",
-      "component": "C10",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00032",
-      "x": 761.0,
-      "y": 828.0,
-      "row": 828,
-      "col": 761,
-      "type": "endpoint",
-      "component": "C7",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00033",
-      "x": 775.0,
-      "y": 235.0,
-      "row": 235,
-      "col": 775,
-      "type": "endpoint",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00034",
-      "x": 784.0,
-      "y": 830.0,
-      "row": 830,
-      "col": 784,
-      "type": "endpoint",
-      "component": "C7",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00035",
-      "x": 793.0,
-      "y": 220.0,
-      "row": 220,
-      "col": 793,
-      "type": "junction",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00036",
-      "x": 794.0,
-      "y": 474.0,
-      "row": 474,
-      "col": 794,
-      "type": "endpoint",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00037",
-      "x": 809.0,
-      "y": 234.0,
-      "row": 234,
-      "col": 809,
-      "type": "endpoint",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00038",
-      "x": 852.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 852,
-      "type": "junction",
-      "component": "C5",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00039",
-      "x": 868.0,
-      "y": 740.0,
-      "row": 740,
-      "col": 868,
-      "type": "endpoint",
-      "component": "C5",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00040",
-      "x": 873.0,
-      "y": 855.0,
-      "row": 855,
-      "col": 873,
-      "type": "endpoint",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00041",
-      "x": 880.0,
-      "y": 251.0,
-      "row": 251,
-      "col": 880,
-      "type": "endpoint",
-      "component": "C11",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00042",
-      "x": 880.0,
-      "y": 765.0,
-      "row": 765,
-      "col": 880,
-      "type": "endpoint",
-      "component": "C5",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00043",
-      "x": 883.0,
-      "y": 1090.0,
-      "row": 1090,
-      "col": 883,
-      "type": "endpoint",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00044",
-      "x": 885.0,
-      "y": 260.0,
-      "row": 260,
-      "col": 885,
-      "type": "endpoint",
-      "component": "C11",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00045",
-      "x": 919.0,
-      "y": 438.0,
-      "row": 438,
-      "col": 919,
-      "type": "endpoint",
-      "component": "C8",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00046",
-      "x": 922.0,
-      "y": 1089.0,
-      "row": 1089,
-      "col": 922,
-      "type": "junction",
-      "component": "C3",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00047",
-      "x": 933.0,
-      "y": 499.0,
-      "row": 499,
-      "col": 933,
-      "type": "endpoint",
-      "component": "C8",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00048",
-      "x": 939.0,
-      "y": 1106.0,
-      "row": 1106,
-      "col": 939,
-      "type": "endpoint",
-      "component": "C3",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00049",
-      "x": 953.0,
-      "y": 315.0,
-      "row": 315,
-      "col": 953,
-      "type": "endpoint",
-      "component": "C12",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00050",
-      "x": 967.0,
-      "y": 315.0,
-      "row": 315,
-      "col": 967,
-      "type": "endpoint",
-      "component": "C12",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00051",
-      "x": 979.0,
-      "y": 42.0,
-      "row": 42,
-      "col": 979,
-      "type": "endpoint",
-      "component": "C6",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00052",
-      "x": 985.0,
-      "y": 335.0,
-      "row": 335,
-      "col": 985,
-      "type": "endpoint",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00053",
-      "x": 979.41,
-      "y": 42.0,
-      "row": 42,
-      "col": 979,
-      "type": "path",
-      "component": "C6",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00054",
-      "x": 1007.0,
-      "y": 792.59,
-      "row": 793,
-      "col": 1007,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00055",
-      "x": 1007.0,
-      "y": 816.59,
-      "row": 817,
-      "col": 1007,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00056",
-      "x": 1025.93,
-      "y": 824.0,
-      "row": 824,
-      "col": 1026,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00057",
-      "x": 1049.93,
-      "y": 824.0,
-      "row": 824,
-      "col": 1050,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00058",
-      "x": 1073.93,
-      "y": 824.0,
-      "row": 824,
-      "col": 1074,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00059",
-      "x": 1096.0,
-      "y": 828.27,
-      "row": 828,
-      "col": 1096,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00060",
-      "x": 1096.0,
-      "y": 852.27,
-      "row": 852,
-      "col": 1096,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00061",
-      "x": 1096.0,
-      "y": 876.27,
-      "row": 876,
-      "col": 1096,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00062",
-      "x": 1096.0,
-      "y": 900.27,
-      "row": 900,
-      "col": 1096,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00063",
-      "x": 996.83,
-      "y": 1021.0,
-      "row": 1021,
-      "col": 997,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00064",
-      "x": 972.83,
-      "y": 1021.0,
-      "row": 1021,
-      "col": 973,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00065",
-      "x": 948.83,
-      "y": 1021.0,
-      "row": 1021,
-      "col": 949,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00066",
-      "x": 925.17,
-      "y": 1021.83,
-      "row": 1022,
-      "col": 925,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00067",
-      "x": 923.0,
-      "y": 1044.93,
-      "row": 1045,
-      "col": 923,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00068",
-      "x": 923.0,
-      "y": 1068.93,
-      "row": 1069,
-      "col": 923,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00069",
-      "x": 1020.0,
-      "y": 995.0,
-      "row": 995,
-      "col": 1020,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00070",
-      "x": 1043.17,
-      "y": 1021.0,
-      "row": 1021,
-      "col": 1043,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00071",
-      "x": 1067.17,
-      "y": 1021.0,
-      "row": 1021,
-      "col": 1067,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00072",
-      "x": 1091.17,
-      "y": 1021.0,
-      "row": 1021,
-      "col": 1091,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00073",
-      "x": 1096.0,
-      "y": 1000.07,
-      "row": 1000,
-      "col": 1096,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00074",
-      "x": 1096.0,
-      "y": 976.07,
-      "row": 976,
-      "col": 1096,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00075",
-      "x": 1096.0,
-      "y": 952.07,
-      "row": 952,
-      "col": 1096,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00076",
-      "x": 1096.0,
-      "y": 928.07,
-      "row": 928,
-      "col": 1096,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00077",
-      "x": 1096.0,
-      "y": 904.07,
-      "row": 904,
-      "col": 1096,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00078",
-      "x": 1072.0,
-      "y": 904.0,
-      "row": 904,
-      "col": 1072,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00079",
-      "x": 1048.0,
-      "y": 904.0,
-      "row": 904,
-      "col": 1048,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00080",
-      "x": 1024.0,
-      "y": 904.0,
-      "row": 904,
-      "col": 1024,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00081",
-      "x": 1000.0,
-      "y": 904.0,
-      "row": 904,
-      "col": 1000,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00082",
-      "x": 976.0,
-      "y": 904.0,
-      "row": 904,
-      "col": 976,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00083",
-      "x": 952.0,
-      "y": 904.0,
-      "row": 904,
-      "col": 952,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00084",
-      "x": 928.0,
-      "y": 904.0,
-      "row": 904,
-      "col": 928,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00085",
-      "x": 904.0,
-      "y": 904.0,
-      "row": 904,
-      "col": 904,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00086",
-      "x": 881.17,
-      "y": 901.17,
-      "row": 901,
-      "col": 881,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00087",
-      "x": 879.0,
-      "y": 878.07,
-      "row": 878,
-      "col": 879,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00088",
-      "x": 872.0,
-      "y": 856.97,
-      "row": 857,
-      "col": 872,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00089",
-      "x": 1146.0,
-      "y": 705.41,
-      "row": 705,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00090",
-      "x": 1146.0,
-      "y": 681.41,
-      "row": 681,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00091",
-      "x": 1146.0,
-      "y": 657.41,
-      "row": 657,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00092",
-      "x": 1146.0,
-      "y": 633.41,
-      "row": 633,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00093",
-      "x": 1146.0,
-      "y": 609.41,
-      "row": 609,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00094",
-      "x": 1146.0,
-      "y": 585.41,
-      "row": 585,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00095",
-      "x": 1146.0,
-      "y": 561.41,
-      "row": 561,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00096",
-      "x": 1146.0,
-      "y": 537.41,
-      "row": 537,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00097",
-      "x": 1146.0,
-      "y": 513.41,
-      "row": 513,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00098",
-      "x": 1146.0,
-      "y": 489.41,
-      "row": 489,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00099",
-      "x": 1146.0,
-      "y": 465.41,
-      "row": 465,
-      "col": 1146,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00100",
-      "x": 1137.24,
-      "y": 449.0,
-      "row": 449,
-      "col": 1137,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00101",
-      "x": 1113.24,
-      "y": 449.0,
-      "row": 449,
-      "col": 1113,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00102",
-      "x": 1089.24,
-      "y": 449.0,
-      "row": 449,
-      "col": 1089,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00103",
-      "x": 1066.34,
-      "y": 446.34,
-      "row": 446,
-      "col": 1066,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00104",
-      "x": 1065.0,
-      "y": 422.9,
-      "row": 423,
-      "col": 1065,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00105",
-      "x": 1065.0,
-      "y": 398.9,
-      "row": 399,
-      "col": 1065,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00106",
-      "x": 1065.0,
-      "y": 374.9,
-      "row": 375,
-      "col": 1065,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00107",
-      "x": 1065.0,
-      "y": 350.9,
-      "row": 351,
-      "col": 1065,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00108",
-      "x": 1054.97,
-      "y": 334.0,
-      "row": 334,
-      "col": 1055,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00109",
-      "x": 1030.97,
-      "y": 334.0,
-      "row": 334,
-      "col": 1031,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00110",
-      "x": 1006.97,
-      "y": 334.0,
-      "row": 334,
-      "col": 1007,
-      "type": "path",
-      "component": "C4",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00111",
-      "x": 183.0,
-      "y": 424.59,
-      "row": 425,
-      "col": 183,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00112",
-      "x": 183.0,
-      "y": 448.59,
-      "row": 449,
-      "col": 183,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00113",
-      "x": 169.49,
-      "y": 462.0,
-      "row": 462,
-      "col": 169,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00114",
-      "x": 145.49,
-      "y": 462.0,
-      "row": 462,
-      "col": 145,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00115",
-      "x": 121.49,
-      "y": 462.0,
-      "row": 462,
-      "col": 121,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00116",
-      "x": 97.49,
-      "y": 462.0,
-      "row": 462,
-      "col": 97,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00117",
-      "x": 79.0,
-      "y": 470.44,
-      "row": 470,
-      "col": 79,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00118",
-      "x": 79.0,
-      "y": 494.44,
-      "row": 494,
-      "col": 79,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00119",
-      "x": 79.0,
-      "y": 518.44,
-      "row": 518,
-      "col": 79,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00120",
-      "x": 79.0,
-      "y": 542.44,
-      "row": 542,
-      "col": 79,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00121",
-      "x": 79.0,
-      "y": 566.44,
-      "row": 566,
-      "col": 79,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00122",
-      "x": 79.0,
-      "y": 590.44,
-      "row": 590,
-      "col": 79,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00123",
-      "x": 79.0,
-      "y": 614.44,
-      "row": 614,
-      "col": 79,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00124",
-      "x": 97.62,
-      "y": 621.0,
-      "row": 621,
-      "col": 98,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00125",
-      "x": 121.62,
-      "y": 621.0,
-      "row": 621,
-      "col": 122,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00126",
-      "x": 145.62,
-      "y": 621.0,
-      "row": 621,
-      "col": 146,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00127",
-      "x": 169.62,
-      "y": 621.0,
-      "row": 621,
-      "col": 170,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00128",
-      "x": 190.72,
-      "y": 614.0,
-      "row": 614,
-      "col": 191,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00129",
-      "x": 214.51,
-      "y": 613.49,
-      "row": 613,
-      "col": 215,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00130",
-      "x": 221.0,
-      "y": 592.18,
-      "row": 592,
-      "col": 221,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00131",
-      "x": 221.0,
-      "y": 568.18,
-      "row": 568,
-      "col": 221,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00132",
-      "x": 241.16,
-      "y": 562.0,
-      "row": 562,
-      "col": 241,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00133",
-      "x": 265.16,
-      "y": 562.0,
-      "row": 562,
-      "col": 265,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00134",
-      "x": 289.16,
-      "y": 562.0,
-      "row": 562,
-      "col": 289,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00135",
-      "x": 313.16,
-      "y": 562.0,
-      "row": 562,
-      "col": 313,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00136",
-      "x": 217.0,
-      "y": 844.76,
-      "row": 845,
-      "col": 217,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00137",
-      "x": 217.0,
-      "y": 868.76,
-      "row": 869,
-      "col": 217,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00138",
-      "x": 217.0,
-      "y": 892.76,
-      "row": 893,
-      "col": 217,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00139",
-      "x": 217.0,
-      "y": 916.76,
-      "row": 917,
-      "col": 217,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00140",
-      "x": 217.0,
-      "y": 940.76,
-      "row": 941,
-      "col": 217,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00141",
-      "x": 217.0,
-      "y": 964.76,
-      "row": 965,
-      "col": 217,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00142",
-      "x": 217.0,
-      "y": 988.76,
-      "row": 989,
-      "col": 217,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00143",
-      "x": 217.0,
-      "y": 1012.76,
-      "row": 1013,
-      "col": 217,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00144",
-      "x": 217.0,
-      "y": 1036.76,
-      "row": 1037,
-      "col": 217,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00145",
-      "x": 214.0,
-      "y": 1059.51,
-      "row": 1060,
-      "col": 214,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00146",
-      "x": 214.0,
-      "y": 1083.51,
-      "row": 1084,
-      "col": 214,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00147",
-      "x": 214.0,
-      "y": 1107.51,
-      "row": 1108,
-      "col": 214,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00148",
-      "x": 227.62,
-      "y": 1122.0,
-      "row": 1122,
-      "col": 228,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00149",
-      "x": 251.2,
-      "y": 1123.0,
-      "row": 1123,
-      "col": 251,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00150",
-      "x": 275.2,
-      "y": 1123.0,
-      "row": 1123,
-      "col": 275,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00151",
-      "x": 299.2,
-      "y": 1123.0,
-      "row": 1123,
-      "col": 299,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00152",
-      "x": 323.2,
-      "y": 1123.0,
-      "row": 1123,
-      "col": 323,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00153",
-      "x": 347.2,
-      "y": 1123.0,
-      "row": 1123,
-      "col": 347,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00154",
-      "x": 221.0,
-      "y": 799.0,
-      "row": 799,
-      "col": 221,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00155",
-      "x": 221.0,
-      "y": 775.0,
-      "row": 775,
-      "col": 221,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00156",
-      "x": 221.0,
-      "y": 751.0,
-      "row": 751,
-      "col": 221,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00157",
-      "x": 221.0,
-      "y": 727.0,
-      "row": 727,
-      "col": 221,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00158",
-      "x": 221.0,
-      "y": 703.0,
-      "row": 703,
-      "col": 221,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00159",
-      "x": 240.86,
-      "y": 833.0,
-      "row": 833,
-      "col": 241,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00160",
-      "x": 264.86,
-      "y": 833.0,
-      "row": 833,
-      "col": 265,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00161",
-      "x": 288.86,
-      "y": 833.0,
-      "row": 833,
-      "col": 289,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00162",
-      "x": 332.0,
-      "y": 536.0,
-      "row": 536,
-      "col": 332,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00163",
-      "x": 332.0,
-      "y": 512.0,
-      "row": 512,
-      "col": 332,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00164",
-      "x": 332.0,
-      "y": 488.0,
-      "row": 488,
-      "col": 332,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00165",
-      "x": 332.0,
-      "y": 464.0,
-      "row": 464,
-      "col": 332,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 1,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00166",
-      "x": 336.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 336,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00167",
-      "x": 360.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 360,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00168",
-      "x": 384.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 384,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00169",
-      "x": 408.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 408,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00170",
-      "x": 432.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 432,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00171",
-      "x": 456.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 456,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00172",
-      "x": 480.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 480,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00173",
-      "x": 504.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 504,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00174",
-      "x": 528.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 528,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00175",
-      "x": 552.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 552,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00176",
-      "x": 576.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 576,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00177",
-      "x": 600.34,
-      "y": 442.0,
-      "row": 442,
-      "col": 600,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00178",
-      "x": 355.17,
-      "y": 562.0,
-      "row": 562,
-      "col": 355,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00179",
-      "x": 379.17,
-      "y": 562.0,
-      "row": 562,
-      "col": 379,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00180",
-      "x": 403.17,
-      "y": 562.0,
-      "row": 562,
-      "col": 403,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00181",
-      "x": 427.17,
-      "y": 562.0,
-      "row": 562,
-      "col": 427,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00182",
-      "x": 451.17,
-      "y": 562.0,
-      "row": 562,
-      "col": 451,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00183",
-      "x": 475.17,
-      "y": 562.0,
-      "row": 562,
-      "col": 475,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00184",
-      "x": 499.17,
-      "y": 562.0,
-      "row": 562,
-      "col": 499,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00185",
-      "x": 349.0,
-      "y": 1099.41,
-      "row": 1099,
-      "col": 349,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00186",
-      "x": 349.0,
-      "y": 1075.41,
-      "row": 1075,
-      "col": 349,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00187",
-      "x": 349.0,
-      "y": 1051.41,
-      "row": 1051,
-      "col": 349,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00188",
-      "x": 377.0,
-      "y": 1034.0,
-      "row": 1034,
-      "col": 377,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00189",
-      "x": 401.0,
-      "y": 1034.0,
-      "row": 1034,
-      "col": 401,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00190",
-      "x": 425.0,
-      "y": 1034.0,
-      "row": 1034,
-      "col": 425,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00191",
-      "x": 449.0,
-      "y": 1034.0,
-      "row": 1034,
-      "col": 449,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00192",
-      "x": 473.0,
-      "y": 1034.0,
-      "row": 1034,
-      "col": 473,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00193",
-      "x": 497.0,
-      "y": 1034.0,
-      "row": 1034,
-      "col": 497,
-      "type": "path",
-      "component": "C2",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00194",
-      "x": 386.0,
-      "y": 59.83,
-      "row": 60,
-      "col": 386,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00195",
-      "x": 393.1,
-      "y": 40.0,
-      "row": 40,
-      "col": 393,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00196",
-      "x": 417.1,
-      "y": 40.0,
-      "row": 40,
-      "col": 417,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00197",
-      "x": 441.1,
-      "y": 40.0,
-      "row": 40,
-      "col": 441,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00198",
-      "x": 465.1,
-      "y": 40.0,
-      "row": 40,
-      "col": 465,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00199",
-      "x": 489.1,
-      "y": 40.0,
-      "row": 40,
-      "col": 489,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00200",
-      "x": 510.0,
-      "y": 46.62,
-      "row": 47,
-      "col": 510,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00201",
-      "x": 510.0,
-      "y": 70.62,
-      "row": 71,
-      "col": 510,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00202",
-      "x": 510.0,
-      "y": 94.62,
-      "row": 95,
-      "col": 510,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00203",
-      "x": 510.0,
-      "y": 118.62,
-      "row": 119,
-      "col": 510,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00204",
-      "x": 500.0,
-      "y": 538.0,
-      "row": 538,
-      "col": 500,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00205",
-      "x": 510.69,
-      "y": 520.0,
-      "row": 520,
-      "col": 511,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00206",
-      "x": 534.27,
-      "y": 519.0,
-      "row": 519,
-      "col": 534,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00207",
-      "x": 558.27,
-      "y": 519.0,
-      "row": 519,
-      "col": 558,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00208",
-      "x": 582.27,
-      "y": 519.0,
-      "row": 519,
-      "col": 582,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00209",
-      "x": 602.09,
-      "y": 508.91,
-      "row": 509,
-      "col": 602,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00210",
-      "x": 500.0,
-      "y": 586.0,
-      "row": 586,
-      "col": 500,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00211",
-      "x": 500.0,
-      "y": 610.0,
-      "row": 610,
-      "col": 500,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00212",
-      "x": 510.76,
-      "y": 625.0,
-      "row": 625,
-      "col": 511,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00213",
-      "x": 534.76,
-      "y": 625.0,
-      "row": 625,
-      "col": 535,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00214",
-      "x": 555.86,
-      "y": 632.0,
-      "row": 632,
-      "col": 556,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00215",
-      "x": 576.68,
-      "y": 638.32,
-      "row": 638,
-      "col": 577,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00216",
-      "x": 510.0,
-      "y": 153.0,
-      "row": 153,
-      "col": 510,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00217",
-      "x": 510.0,
-      "y": 177.0,
-      "row": 177,
-      "col": 510,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00218",
-      "x": 510.0,
-      "y": 201.0,
-      "row": 201,
-      "col": 510,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00219",
-      "x": 521.17,
-      "y": 215.0,
-      "row": 215,
-      "col": 521,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00220",
-      "x": 545.17,
-      "y": 215.0,
-      "row": 215,
-      "col": 545,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00221",
-      "x": 569.17,
-      "y": 215.0,
-      "row": 215,
-      "col": 569,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00222",
-      "x": 593.17,
-      "y": 215.0,
-      "row": 215,
-      "col": 593,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00223",
-      "x": 603.0,
-      "y": 230.34,
-      "row": 230,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00224",
-      "x": 603.0,
-      "y": 254.34,
-      "row": 254,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00225",
-      "x": 603.0,
-      "y": 278.34,
-      "row": 278,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00226",
-      "x": 603.0,
-      "y": 302.34,
-      "row": 302,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00227",
-      "x": 603.0,
-      "y": 326.34,
-      "row": 326,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00228",
-      "x": 603.0,
-      "y": 350.34,
-      "row": 350,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00229",
-      "x": 603.0,
-      "y": 374.34,
-      "row": 374,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00230",
-      "x": 603.0,
-      "y": 398.34,
-      "row": 398,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00231",
-      "x": 603.0,
-      "y": 422.34,
-      "row": 422,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00232",
-      "x": 534.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 534,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00233",
-      "x": 558.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 558,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00234",
-      "x": 582.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 582,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00235",
-      "x": 606.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 606,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00236",
-      "x": 630.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 630,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00237",
-      "x": 654.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 654,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00238",
-      "x": 678.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 678,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00239",
-      "x": 702.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 702,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00240",
-      "x": 726.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 726,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00241",
-      "x": 750.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 750,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00242",
-      "x": 774.0,
-      "y": 129.0,
-      "row": 129,
-      "col": 774,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00243",
-      "x": 793.0,
-      "y": 136.34,
-      "row": 136,
-      "col": 793,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00244",
-      "x": 793.0,
-      "y": 160.34,
-      "row": 160,
-      "col": 793,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00245",
-      "x": 793.0,
-      "y": 184.34,
-      "row": 184,
-      "col": 793,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00246",
-      "x": 793.0,
-      "y": 208.34,
-      "row": 208,
-      "col": 793,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00247",
-      "x": 603.0,
-      "y": 466.0,
-      "row": 466,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00248",
-      "x": 603.0,
-      "y": 490.0,
-      "row": 490,
-      "col": 603,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00249",
-      "x": 614.0,
-      "y": 845.41,
-      "row": 845,
-      "col": 614,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00250",
-      "x": 614.0,
-      "y": 821.41,
-      "row": 821,
-      "col": 614,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00251",
-      "x": 614.0,
-      "y": 797.41,
-      "row": 797,
-      "col": 614,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00252",
-      "x": 615.0,
-      "y": 773.83,
-      "row": 774,
-      "col": 615,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00253",
-      "x": 637.0,
-      "y": 523.79,
-      "row": 524,
-      "col": 637,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00254",
-      "x": 643.51,
-      "y": 500.0,
-      "row": 500,
-      "col": 644,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00255",
-      "x": 667.51,
-      "y": 500.0,
-      "row": 500,
-      "col": 668,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00256",
-      "x": 691.51,
-      "y": 500.0,
-      "row": 500,
-      "col": 692,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00257",
-      "x": 715.51,
-      "y": 500.0,
-      "row": 500,
-      "col": 716,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00258",
-      "x": 739.51,
-      "y": 500.0,
-      "row": 500,
-      "col": 740,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00259",
-      "x": 763.51,
-      "y": 500.0,
-      "row": 500,
-      "col": 764,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00260",
-      "x": 787.51,
-      "y": 500.0,
-      "row": 500,
-      "col": 788,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00261",
-      "x": 793.0,
-      "y": 479.14,
-      "row": 479,
-      "col": 793,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00262",
-      "x": 614.0,
-      "y": 743.56,
-      "row": 744,
-      "col": 614,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 4,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00263",
-      "x": 614.0,
-      "y": 719.56,
-      "row": 720,
-      "col": 614,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00264",
-      "x": 623.72,
-      "y": 700.0,
-      "row": 700,
-      "col": 624,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00265",
-      "x": 645.75,
-      "y": 695.25,
-      "row": 695,
-      "col": 646,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00266",
-      "x": 650.0,
-      "y": 673.01,
-      "row": 673,
-      "col": 650,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00267",
-      "x": 657.77,
-      "y": 652.23,
-      "row": 652,
-      "col": 658,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 2,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00268",
-      "x": 665.55,
-      "y": 631.45,
-      "row": 631,
-      "col": 666,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00269",
-      "x": 649.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 649,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00270",
-      "x": 673.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 673,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00271",
-      "x": 697.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 697,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00272",
-      "x": 721.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 721,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00273",
-      "x": 745.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 745,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00274",
-      "x": 769.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 769,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00275",
-      "x": 793.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 793,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00276",
-      "x": 817.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 817,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00277",
-      "x": 841.0,
-      "y": 763.0,
-      "row": 763,
-      "col": 841,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00278",
-      "x": 668.49,
-      "y": 838.51,
-      "row": 839,
-      "col": 668,
-      "type": "path",
-      "component": "C9",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00279",
-      "x": 782.83,
-      "y": 830.17,
-      "row": 830,
-      "col": 783,
-      "type": "path",
-      "component": "C7",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00280",
-      "x": 792.79,
-      "y": 220.0,
-      "row": 220,
-      "col": 793,
-      "type": "path",
-      "component": "C1",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00281",
-      "x": 867.56,
-      "y": 745.44,
-      "row": 745,
-      "col": 868,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00282",
-      "x": 874.76,
-      "y": 766.0,
-      "row": 766,
-      "col": 875,
-      "type": "path",
-      "component": "C5",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00283",
-      "x": 906.59,
-      "y": 1089.0,
-      "row": 1089,
-      "col": 907,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00284",
-      "x": 931.0,
-      "y": 457.03,
-      "row": 457,
-      "col": 931,
-      "type": "path",
-      "component": "C8",
-      "zoneOrder": 3,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00285",
-      "x": 934.0,
-      "y": 479.79,
-      "row": 480,
-      "col": 934,
-      "type": "path",
-      "component": "C8",
-      "zoneOrder": 5,
-      "area_type": "zone"
-    },
-    {
-      "id": "H00286",
-      "x": 938.37,
-      "y": 1106.0,
-      "row": 1106,
-      "col": 938,
-      "type": "path",
-      "component": "C3",
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    },
-    {
-      "id": "H00287",
-      "x": 615.56,
-      "y": 587.02,
-      "row": 587,
-      "col": 616,
-      "type": "spawn",
-      "component": null,
-      "zoneOrder": null,
-      "area_type": "neutral_corridor"
-    }
-  ],
-  "connections": [
-    {
-      "from": "H00000",
-      "to": "H00053"
-    },
-    {
-      "from": "H00053",
-      "to": "H00051"
-    },
-    {
-      "from": "H00001",
-      "to": "H00054"
-    },
-    {
-      "from": "H00054",
-      "to": "H00055"
-    },
-    {
-      "from": "H00055",
-      "to": "H00056"
-    },
-    {
-      "from": "H00056",
-      "to": "H00057"
-    },
-    {
-      "from": "H00057",
-      "to": "H00058"
-    },
-    {
-      "from": "H00058",
-      "to": "H00059"
-    },
-    {
-      "from": "H00059",
-      "to": "H00060"
-    },
-    {
-      "from": "H00060",
-      "to": "H00061"
-    },
-    {
-      "from": "H00061",
-      "to": "H00062"
-    },
-    {
-      "from": "H00062",
-      "to": "H00004"
-    },
-    {
-      "from": "H00002",
-      "to": "H00063"
-    },
-    {
-      "from": "H00063",
-      "to": "H00064"
-    },
-    {
-      "from": "H00064",
-      "to": "H00065"
-    },
-    {
-      "from": "H00065",
-      "to": "H00066"
-    },
-    {
-      "from": "H00066",
-      "to": "H00067"
-    },
-    {
-      "from": "H00067",
-      "to": "H00068"
-    },
-    {
-      "from": "H00068",
-      "to": "H00046"
-    },
-    {
-      "from": "H00002",
-      "to": "H00069"
-    },
-    {
-      "from": "H00069",
-      "to": "H00003"
-    },
-    {
-      "from": "H00002",
-      "to": "H00070"
-    },
-    {
-      "from": "H00070",
-      "to": "H00071"
-    },
-    {
-      "from": "H00071",
-      "to": "H00072"
-    },
-    {
-      "from": "H00072",
-      "to": "H00073"
-    },
-    {
-      "from": "H00073",
-      "to": "H00074"
-    },
-    {
-      "from": "H00074",
-      "to": "H00075"
-    },
-    {
-      "from": "H00075",
-      "to": "H00076"
-    },
-    {
-      "from": "H00076",
-      "to": "H00077"
-    },
-    {
-      "from": "H00077",
-      "to": "H00004"
-    },
-    {
-      "from": "H00004",
-      "to": "H00078"
-    },
-    {
-      "from": "H00078",
-      "to": "H00079"
-    },
-    {
-      "from": "H00079",
-      "to": "H00080"
-    },
-    {
-      "from": "H00080",
-      "to": "H00081"
-    },
-    {
-      "from": "H00081",
-      "to": "H00082"
-    },
-    {
-      "from": "H00082",
-      "to": "H00083"
-    },
-    {
-      "from": "H00083",
-      "to": "H00084"
-    },
-    {
-      "from": "H00084",
-      "to": "H00085"
-    },
-    {
-      "from": "H00085",
-      "to": "H00086"
-    },
-    {
-      "from": "H00086",
-      "to": "H00087"
-    },
-    {
-      "from": "H00087",
-      "to": "H00088"
-    },
-    {
-      "from": "H00088",
-      "to": "H00040"
-    },
-    {
-      "from": "H00005",
-      "to": "H00089"
-    },
-    {
-      "from": "H00089",
-      "to": "H00090"
-    },
-    {
-      "from": "H00090",
-      "to": "H00091"
-    },
-    {
-      "from": "H00091",
-      "to": "H00092"
-    },
-    {
-      "from": "H00092",
-      "to": "H00093"
-    },
-    {
-      "from": "H00093",
-      "to": "H00094"
-    },
-    {
-      "from": "H00094",
-      "to": "H00095"
-    },
-    {
-      "from": "H00095",
-      "to": "H00096"
-    },
-    {
-      "from": "H00096",
-      "to": "H00097"
-    },
-    {
-      "from": "H00097",
-      "to": "H00098"
-    },
-    {
-      "from": "H00098",
-      "to": "H00099"
-    },
-    {
-      "from": "H00099",
-      "to": "H00100"
-    },
-    {
-      "from": "H00100",
-      "to": "H00101"
-    },
-    {
-      "from": "H00101",
-      "to": "H00102"
-    },
-    {
-      "from": "H00102",
-      "to": "H00103"
-    },
-    {
-      "from": "H00103",
-      "to": "H00104"
-    },
-    {
-      "from": "H00104",
-      "to": "H00105"
-    },
-    {
-      "from": "H00105",
-      "to": "H00106"
-    },
-    {
-      "from": "H00106",
-      "to": "H00107"
-    },
-    {
-      "from": "H00107",
-      "to": "H00108"
-    },
-    {
-      "from": "H00108",
-      "to": "H00109"
-    },
-    {
-      "from": "H00109",
-      "to": "H00110"
-    },
-    {
-      "from": "H00110",
-      "to": "H00052"
-    },
-    {
-      "from": "H00006",
-      "to": "H00111"
-    },
-    {
-      "from": "H00111",
-      "to": "H00112"
-    },
-    {
-      "from": "H00112",
-      "to": "H00113"
-    },
-    {
-      "from": "H00113",
-      "to": "H00114"
-    },
-    {
-      "from": "H00114",
-      "to": "H00115"
-    },
-    {
-      "from": "H00115",
-      "to": "H00116"
-    },
-    {
-      "from": "H00116",
-      "to": "H00117"
-    },
-    {
-      "from": "H00117",
-      "to": "H00118"
-    },
-    {
-      "from": "H00118",
-      "to": "H00119"
-    },
-    {
-      "from": "H00119",
-      "to": "H00120"
-    },
-    {
-      "from": "H00120",
-      "to": "H00121"
-    },
-    {
-      "from": "H00121",
-      "to": "H00122"
-    },
-    {
-      "from": "H00122",
-      "to": "H00123"
-    },
-    {
-      "from": "H00123",
-      "to": "H00124"
-    },
-    {
-      "from": "H00124",
-      "to": "H00125"
-    },
-    {
-      "from": "H00125",
-      "to": "H00126"
-    },
-    {
-      "from": "H00126",
-      "to": "H00127"
-    },
-    {
-      "from": "H00127",
-      "to": "H00128"
-    },
-    {
-      "from": "H00128",
-      "to": "H00129"
-    },
-    {
-      "from": "H00129",
-      "to": "H00130"
-    },
-    {
-      "from": "H00130",
-      "to": "H00131"
-    },
-    {
-      "from": "H00131",
-      "to": "H00132"
-    },
-    {
-      "from": "H00132",
-      "to": "H00133"
-    },
-    {
-      "from": "H00133",
-      "to": "H00134"
-    },
-    {
-      "from": "H00134",
-      "to": "H00135"
-    },
-    {
-      "from": "H00135",
-      "to": "H00010"
-    },
-    {
-      "from": "H00007",
-      "to": "H00136"
-    },
-    {
-      "from": "H00136",
-      "to": "H00137"
-    },
-    {
-      "from": "H00137",
-      "to": "H00138"
-    },
-    {
-      "from": "H00138",
-      "to": "H00139"
-    },
-    {
-      "from": "H00139",
-      "to": "H00140"
-    },
-    {
-      "from": "H00140",
-      "to": "H00141"
-    },
-    {
-      "from": "H00141",
-      "to": "H00142"
-    },
-    {
-      "from": "H00142",
-      "to": "H00143"
-    },
-    {
-      "from": "H00143",
-      "to": "H00144"
-    },
-    {
-      "from": "H00144",
-      "to": "H00145"
-    },
-    {
-      "from": "H00145",
-      "to": "H00146"
-    },
-    {
-      "from": "H00146",
-      "to": "H00147"
-    },
-    {
-      "from": "H00147",
-      "to": "H00148"
-    },
-    {
-      "from": "H00148",
-      "to": "H00149"
-    },
-    {
-      "from": "H00149",
-      "to": "H00150"
-    },
-    {
-      "from": "H00150",
-      "to": "H00151"
-    },
-    {
-      "from": "H00151",
-      "to": "H00152"
-    },
-    {
-      "from": "H00152",
-      "to": "H00153"
-    },
-    {
-      "from": "H00153",
-      "to": "H00012"
-    },
-    {
-      "from": "H00007",
-      "to": "H00154"
-    },
-    {
-      "from": "H00154",
-      "to": "H00155"
-    },
-    {
-      "from": "H00155",
-      "to": "H00156"
-    },
-    {
-      "from": "H00156",
-      "to": "H00157"
-    },
-    {
-      "from": "H00157",
-      "to": "H00158"
-    },
-    {
-      "from": "H00158",
-      "to": "H00008"
-    },
-    {
-      "from": "H00007",
-      "to": "H00159"
-    },
-    {
-      "from": "H00159",
-      "to": "H00160"
-    },
-    {
-      "from": "H00160",
-      "to": "H00161"
-    },
-    {
-      "from": "H00161",
-      "to": "H00009"
-    },
-    {
-      "from": "H00010",
-      "to": "H00162"
-    },
-    {
-      "from": "H00162",
-      "to": "H00163"
-    },
-    {
-      "from": "H00163",
-      "to": "H00164"
-    },
-    {
-      "from": "H00164",
-      "to": "H00165"
-    },
-    {
-      "from": "H00165",
-      "to": "H00166"
-    },
-    {
-      "from": "H00166",
-      "to": "H00167"
-    },
-    {
-      "from": "H00167",
-      "to": "H00168"
-    },
-    {
-      "from": "H00168",
-      "to": "H00169"
-    },
-    {
-      "from": "H00169",
-      "to": "H00170"
-    },
-    {
-      "from": "H00170",
-      "to": "H00171"
-    },
-    {
-      "from": "H00171",
-      "to": "H00172"
-    },
-    {
-      "from": "H00172",
-      "to": "H00173"
-    },
-    {
-      "from": "H00173",
-      "to": "H00174"
-    },
-    {
-      "from": "H00174",
-      "to": "H00175"
-    },
-    {
-      "from": "H00175",
-      "to": "H00176"
-    },
-    {
-      "from": "H00176",
-      "to": "H00177"
-    },
-    {
-      "from": "H00177",
-      "to": "H00020"
-    },
-    {
-      "from": "H00010",
-      "to": "H00178"
-    },
-    {
-      "from": "H00178",
-      "to": "H00179"
-    },
-    {
-      "from": "H00179",
-      "to": "H00180"
-    },
-    {
-      "from": "H00180",
-      "to": "H00181"
-    },
-    {
-      "from": "H00181",
-      "to": "H00182"
-    },
-    {
-      "from": "H00182",
-      "to": "H00183"
-    },
-    {
-      "from": "H00183",
-      "to": "H00184"
-    },
-    {
-      "from": "H00184",
-      "to": "H00017"
-    },
-    {
-      "from": "H00011",
-      "to": "H00013"
-    },
-    {
-      "from": "H00012",
-      "to": "H00185"
-    },
-    {
-      "from": "H00185",
-      "to": "H00186"
-    },
-    {
-      "from": "H00186",
-      "to": "H00187"
-    },
-    {
-      "from": "H00187",
-      "to": "H00013"
-    },
-    {
-      "from": "H00012",
-      "to": "H00014"
-    },
-    {
-      "from": "H00013",
-      "to": "H00188"
-    },
-    {
-      "from": "H00188",
-      "to": "H00189"
-    },
-    {
-      "from": "H00189",
-      "to": "H00190"
-    },
-    {
-      "from": "H00190",
-      "to": "H00191"
-    },
-    {
-      "from": "H00191",
-      "to": "H00192"
-    },
-    {
-      "from": "H00192",
-      "to": "H00193"
-    },
-    {
-      "from": "H00193",
-      "to": "H00016"
-    },
-    {
-      "from": "H00015",
-      "to": "H00194"
-    },
-    {
-      "from": "H00194",
-      "to": "H00195"
-    },
-    {
-      "from": "H00195",
-      "to": "H00196"
-    },
-    {
-      "from": "H00196",
-      "to": "H00197"
-    },
-    {
-      "from": "H00197",
-      "to": "H00198"
-    },
-    {
-      "from": "H00198",
-      "to": "H00199"
-    },
-    {
-      "from": "H00199",
-      "to": "H00200"
-    },
-    {
-      "from": "H00200",
-      "to": "H00201"
-    },
-    {
-      "from": "H00201",
-      "to": "H00202"
-    },
-    {
-      "from": "H00202",
-      "to": "H00203"
-    },
-    {
-      "from": "H00203",
-      "to": "H00018"
-    },
-    {
-      "from": "H00017",
-      "to": "H00204"
-    },
-    {
-      "from": "H00204",
-      "to": "H00205"
-    },
-    {
-      "from": "H00205",
-      "to": "H00206"
-    },
-    {
-      "from": "H00206",
-      "to": "H00207"
-    },
-    {
-      "from": "H00207",
-      "to": "H00208"
-    },
-    {
-      "from": "H00208",
-      "to": "H00209"
-    },
-    {
-      "from": "H00209",
-      "to": "H00021"
-    },
-    {
-      "from": "H00017",
-      "to": "H00210"
-    },
-    {
-      "from": "H00210",
-      "to": "H00211"
-    },
-    {
-      "from": "H00211",
-      "to": "H00212"
-    },
-    {
-      "from": "H00212",
-      "to": "H00213"
-    },
-    {
-      "from": "H00213",
-      "to": "H00214"
-    },
-    {
-      "from": "H00214",
-      "to": "H00215"
-    },
-    {
-      "from": "H00215",
-      "to": "H00019"
-    },
-    {
-      "from": "H00018",
-      "to": "H00216"
-    },
-    {
-      "from": "H00216",
-      "to": "H00217"
-    },
-    {
-      "from": "H00217",
-      "to": "H00218"
-    },
-    {
-      "from": "H00218",
-      "to": "H00219"
-    },
-    {
-      "from": "H00219",
-      "to": "H00220"
-    },
-    {
-      "from": "H00220",
-      "to": "H00221"
-    },
-    {
-      "from": "H00221",
-      "to": "H00222"
-    },
-    {
-      "from": "H00222",
-      "to": "H00223"
-    },
-    {
-      "from": "H00223",
-      "to": "H00224"
-    },
-    {
-      "from": "H00224",
-      "to": "H00225"
-    },
-    {
-      "from": "H00225",
-      "to": "H00226"
-    },
-    {
-      "from": "H00226",
-      "to": "H00227"
-    },
-    {
-      "from": "H00227",
-      "to": "H00228"
-    },
-    {
-      "from": "H00228",
-      "to": "H00229"
-    },
-    {
-      "from": "H00229",
-      "to": "H00230"
-    },
-    {
-      "from": "H00230",
-      "to": "H00231"
-    },
-    {
-      "from": "H00231",
-      "to": "H00020"
-    },
-    {
-      "from": "H00018",
-      "to": "H00232"
-    },
-    {
-      "from": "H00232",
-      "to": "H00233"
-    },
-    {
-      "from": "H00233",
-      "to": "H00234"
-    },
-    {
-      "from": "H00234",
-      "to": "H00235"
-    },
-    {
-      "from": "H00235",
-      "to": "H00236"
-    },
-    {
-      "from": "H00236",
-      "to": "H00237"
-    },
-    {
-      "from": "H00237",
-      "to": "H00238"
-    },
-    {
-      "from": "H00238",
-      "to": "H00239"
-    },
-    {
-      "from": "H00239",
-      "to": "H00240"
-    },
-    {
-      "from": "H00240",
-      "to": "H00241"
-    },
-    {
-      "from": "H00241",
-      "to": "H00242"
-    },
-    {
-      "from": "H00242",
-      "to": "H00243"
-    },
-    {
-      "from": "H00243",
-      "to": "H00244"
-    },
-    {
-      "from": "H00244",
-      "to": "H00245"
-    },
-    {
-      "from": "H00245",
-      "to": "H00246"
-    },
-    {
-      "from": "H00246",
-      "to": "H00035"
-    },
-    {
-      "from": "H00020",
-      "to": "H00247"
-    },
-    {
-      "from": "H00247",
-      "to": "H00248"
-    },
-    {
-      "from": "H00248",
-      "to": "H00021"
-    },
-    {
-      "from": "H00021",
-      "to": "H00023"
-    },
-    {
-      "from": "H00022",
-      "to": "H00249"
-    },
-    {
-      "from": "H00249",
-      "to": "H00250"
-    },
-    {
-      "from": "H00250",
-      "to": "H00251"
-    },
-    {
-      "from": "H00251",
-      "to": "H00252"
-    },
-    {
-      "from": "H00252",
-      "to": "H00024"
-    },
-    {
-      "from": "H00023",
-      "to": "H00253"
-    },
-    {
-      "from": "H00253",
-      "to": "H00025"
-    },
-    {
-      "from": "H00023",
-      "to": "H00254"
-    },
-    {
-      "from": "H00254",
-      "to": "H00255"
-    },
-    {
-      "from": "H00255",
-      "to": "H00256"
-    },
-    {
-      "from": "H00256",
-      "to": "H00257"
-    },
-    {
-      "from": "H00257",
-      "to": "H00258"
-    },
-    {
-      "from": "H00258",
-      "to": "H00259"
-    },
-    {
-      "from": "H00259",
-      "to": "H00260"
-    },
-    {
-      "from": "H00260",
-      "to": "H00261"
-    },
-    {
-      "from": "H00261",
-      "to": "H00036"
-    },
-    {
-      "from": "H00024",
-      "to": "H00262"
-    },
-    {
-      "from": "H00262",
-      "to": "H00263"
-    },
-    {
-      "from": "H00263",
-      "to": "H00264"
-    },
-    {
-      "from": "H00264",
-      "to": "H00265"
-    },
-    {
-      "from": "H00265",
-      "to": "H00266"
-    },
-    {
-      "from": "H00266",
-      "to": "H00267"
-    },
-    {
-      "from": "H00267",
-      "to": "H00268"
-    },
-    {
-      "from": "H00268",
-      "to": "H00027"
-    },
-    {
-      "from": "H00024",
-      "to": "H00269"
-    },
-    {
-      "from": "H00269",
-      "to": "H00270"
-    },
-    {
-      "from": "H00270",
-      "to": "H00271"
-    },
-    {
-      "from": "H00271",
-      "to": "H00272"
-    },
-    {
-      "from": "H00272",
-      "to": "H00273"
-    },
-    {
-      "from": "H00273",
-      "to": "H00274"
-    },
-    {
-      "from": "H00274",
-      "to": "H00275"
-    },
-    {
-      "from": "H00275",
-      "to": "H00276"
-    },
-    {
-      "from": "H00276",
-      "to": "H00277"
-    },
-    {
-      "from": "H00277",
-      "to": "H00038"
-    },
-    {
-      "from": "H00026",
-      "to": "H00278"
-    },
-    {
-      "from": "H00278",
-      "to": "H00029"
-    },
-    {
-      "from": "H00027",
-      "to": "H00028"
-    },
-    {
-      "from": "H00030",
-      "to": "H00031"
-    },
-    {
-      "from": "H00032",
-      "to": "H00279"
-    },
-    {
-      "from": "H00279",
-      "to": "H00034"
-    },
-    {
-      "from": "H00033",
-      "to": "H00280"
-    },
-    {
-      "from": "H00280",
-      "to": "H00035"
-    },
-    {
-      "from": "H00035",
-      "to": "H00037"
-    },
-    {
-      "from": "H00038",
-      "to": "H00281"
-    },
-    {
-      "from": "H00281",
-      "to": "H00039"
-    },
-    {
-      "from": "H00038",
-      "to": "H00282"
-    },
-    {
-      "from": "H00282",
-      "to": "H00042"
-    },
-    {
-      "from": "H00041",
-      "to": "H00044"
-    },
-    {
-      "from": "H00043",
-      "to": "H00283"
-    },
-    {
-      "from": "H00283",
-      "to": "H00046"
-    },
-    {
-      "from": "H00045",
-      "to": "H00284"
-    },
-    {
-      "from": "H00284",
-      "to": "H00285"
-    },
-    {
-      "from": "H00285",
-      "to": "H00047"
-    },
-    {
-      "from": "H00046",
-      "to": "H00286"
-    },
-    {
-      "from": "H00286",
-      "to": "H00048"
-    },
-    {
-      "from": "H00049",
-      "to": "H00050"
-    }
-  ],
-  "special_connections": [
-    {
-      "from": "H00287",
-      "to": "H00025",
-      "type": "spawn_access",
-      "access_id": "original-c1",
-      "distance_px": 57.18,
-      "requires_validation": false
-    },
-    {
-      "from": "H00287",
-      "to": "H00019",
-      "type": "spawn_access",
-      "access_id": "lateral-c1",
-      "distance_px": 63.32,
-      "requires_validation": false
-    },
-    {
-      "from": "H00287",
-      "to": "H00027",
-      "type": "spawn_access",
-      "access_id": "lower-path",
-      "distance_px": 60.79,
-      "requires_validation": false
-    }
-  ],
-  "entrances": [
-    {
-      "id": "entrada-1",
-      "center": {
-        "x": 388.5,
-        "y": 111.0
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00015",
-        "distance_px": 0.0
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-2",
-      "center": {
-        "x": 795.0,
-        "y": 260.0
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00037",
-        "distance_px": 1.0
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-3",
-      "center": {
-        "x": 955.0,
-        "y": 340.0
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00049",
-        "distance_px": 2.0
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-4",
-      "center": {
-        "x": 183.5,
-        "y": 369.5
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00006",
-        "distance_px": 0.0
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-5",
-      "center": {
-        "x": 793.0,
-        "y": 433.5
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00036",
-        "distance_px": 0.0
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-6",
-      "center": {
-        "x": 935.5,
-        "y": 533.0
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00047",
-        "distance_px": 0.0
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-7",
-      "center": {
-        "x": 221.5,
-        "y": 644.0
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00129",
-        "distance_px": 0.72
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-8",
-      "center": {
-        "x": 884.0,
-        "y": 739.0
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00039",
-        "distance_px": 0.0
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-9",
-      "center": {
-        "x": 1008.5,
-        "y": 738.0
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00001",
-        "distance_px": 0.0
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-10",
-      "center": {
-        "x": 850.0,
-        "y": 906.5
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00086",
-        "distance_px": 3.07
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-11",
-      "center": {
-        "x": 523.0,
-        "y": 1025.5
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00016",
-        "distance_px": 0.0
-      },
-      "requires_validation": true
-    },
-    {
-      "id": "entrada-12",
-      "center": {
-        "x": 852.0,
-        "y": 1090.0
-      },
-      "nearest_house_candidate": {
-        "house_id": "H00043",
-        "distance_px": 0.0
-      },
-      "requires_validation": true
-    }
-  ],
-  "spawn_id": "H00287",
-  "source": {
-    "pixel_count": 5893,
-    "component_count": 12,
-    "junction_count": 15
-  },
-  "zone_classification": {
-    "status": "provisional",
-    "method": "conservative_component_propagation",
-    "neutral_corridors": 97,
-    "classified_houses": 190
-  }
+    "status":  "logical_maze_candidate",
+    "spacing_px":  24,
+    "spacing_is_provisional":  true,
+    "houses":  [
+                   {
+                       "id":  "H00019",
+                       "x":  578,
+                       "y":  638,
+                       "row":  638,
+                       "col":  578,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00025",
+                       "x":  645,
+                       "y":  538,
+                       "row":  538,
+                       "col":  645,
+                       "type":  "endpoint",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00027",
+                       "x":  669,
+                       "y":  616,
+                       "row":  616,
+                       "col":  669,
+                       "type":  "cycle_anchor",
+                       "component":  "C5",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00038",
+                       "x":  852,
+                       "y":  763,
+                       "row":  763,
+                       "col":  852,
+                       "type":  "junction",
+                       "component":  "C5",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00039",
+                       "x":  868,
+                       "y":  740,
+                       "row":  740,
+                       "col":  868,
+                       "type":  "endpoint",
+                       "component":  "C5",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00042",
+                       "x":  880,
+                       "y":  765,
+                       "row":  765,
+                       "col":  880,
+                       "type":  "endpoint",
+                       "component":  "C5",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00173",
+                       "x":  503,
+                       "y":  400,
+                       "row":  442,
+                       "col":  504,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00175",
+                       "x":  552.34,
+                       "y":  442,
+                       "row":  442,
+                       "col":  552,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00211",
+                       "x":  500,
+                       "y":  610,
+                       "row":  610,
+                       "col":  500,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00272",
+                       "x":  721,
+                       "y":  763,
+                       "row":  763,
+                       "col":  721,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00273",
+                       "x":  745,
+                       "y":  763,
+                       "row":  763,
+                       "col":  745,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00274",
+                       "x":  769,
+                       "y":  763,
+                       "row":  763,
+                       "col":  769,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00275",
+                       "x":  793,
+                       "y":  763,
+                       "row":  763,
+                       "col":  793,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00276",
+                       "x":  817,
+                       "y":  763,
+                       "row":  763,
+                       "col":  817,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00277",
+                       "x":  841,
+                       "y":  763,
+                       "row":  763,
+                       "col":  841,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00281",
+                       "x":  867.56,
+                       "y":  745.44,
+                       "row":  745,
+                       "col":  868,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00282",
+                       "x":  874.76,
+                       "y":  766,
+                       "row":  766,
+                       "col":  875,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00287",
+                       "x":  615.56,
+                       "y":  587.02,
+                       "row":  587,
+                       "col":  616,
+                       "type":  "spawn",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00288",
+                       "x":  422,
+                       "y":  543,
+                       "row":  543,
+                       "col":  422,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00289",
+                       "x":  420,
+                       "y":  464,
+                       "row":  464,
+                       "col":  420,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00290",
+                       "x":  417,
+                       "y":  502,
+                       "row":  502,
+                       "col":  417,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00291",
+                       "x":  215,
+                       "y":  500,
+                       "row":  500,
+                       "col":  215,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00292",
+                       "x":  295,
+                       "y":  500,
+                       "row":  500,
+                       "col":  295,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00293",
+                       "x":  295,
+                       "y":  478,
+                       "row":  472,
+                       "col":  295,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00295",
+                       "x":  193,
+                       "y":  542,
+                       "row":  542,
+                       "col":  193,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00296",
+                       "x":  104,
+                       "y":  543,
+                       "row":  543,
+                       "col":  104,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00297",
+                       "x":  106,
+                       "y":  419,
+                       "row":  419,
+                       "col":  106,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00298",
+                       "x":  176,
+                       "y":  416,
+                       "row":  416,
+                       "col":  176,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00299",
+                       "x":  175,
+                       "y":  359,
+                       "row":  359,
+                       "col":  175,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00327",
+                       "x":  654,
+                       "y":  205,
+                       "row":  205,
+                       "col":  654,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00328",
+                       "x":  686,
+                       "y":  305,
+                       "row":  305,
+                       "col":  686,
+                       "type":  "endpoint",
+                       "component":  "C1",
+                       "zoneOrder":  2,
+                       "area_type":  "zone",
+                       "challengePoint":  true
+                   },
+                   {
+                       "id":  "H00329",
+                       "x":  480,
+                       "y":  400,
+                       "row":  400,
+                       "col":  480,
+                       "type":  "corridor"
+                   },
+                   {
+                       "id":  "H00330",
+                       "x":  296,
+                       "y":  400,
+                       "row":  400,
+                       "col":  296,
+                       "type":  "corridor"
+                   },
+                   {
+                       "id":  "H00332",
+                       "x":  657,
+                       "y":  441,
+                       "row":  441,
+                       "col":  657,
+                       "type":  "corridor"
+                   },
+                   {
+                       "id":  "H00333",
+                       "x":  655,
+                       "y":  413,
+                       "row":  413,
+                       "col":  655,
+                       "type":  "endpoint",
+                       "zoneOrder":  2,
+                       "component":  "C1",
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00334",
+                       "x":  812,
+                       "y":  303,
+                       "row":  303,
+                       "col":  812,
+                       "type":  "endpoint",
+                       "component":  "C1",
+                       "zoneOrder":  2,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00335",
+                       "x":  863,
+                       "y":  302,
+                       "row":  302,
+                       "col":  863,
+                       "type":  "path",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00336",
+                       "x":  855,
+                       "y":  398,
+                       "row":  398,
+                       "col":  855,
+                       "type":  "path",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00337",
+                       "x":  923,
+                       "y":  394,
+                       "row":  394,
+                       "col":  923,
+                       "type":  "path",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00338",
+                       "x":  918,
+                       "y":  628,
+                       "row":  628,
+                       "col":  918,
+                       "type":  "endpoint",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00339",
+                       "x":  768,
+                       "y":  413,
+                       "row":  413,
+                       "col":  768,
+                       "type":  "endpoint",
+                       "component":  "C1",
+                       "zoneOrder":  2,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00340",
+                       "x":  768,
+                       "y":  446,
+                       "row":  446,
+                       "col":  768,
+                       "type":  "corridor",
+                       "component":  null,
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00341",
+                       "x":  779,
+                       "y":  586,
+                       "row":  586,
+                       "col":  779,
+                       "type":  "junction",
+                       "component":  null,
+                       "zoneOrder":  3,
+                       "area_type":  "zone",
+                       "challengePoint":  true
+                   },
+                   {
+                       "id":  "H00342",
+                       "x":  723,
+                       "y":  646,
+                       "row":  646,
+                       "col":  723,
+                       "type":  "endpoint",
+                       "component":  null,
+                       "zoneOrder":  3,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00343",
+                       "x":  728,
+                       "y":  658,
+                       "row":  658,
+                       "col":  728,
+                       "type":  "path",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00344",
+                       "x":  524,
+                       "y":  658,
+                       "row":  658,
+                       "col":  524,
+                       "type":  "endpoint",
+                       "component":  null,
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00345",
+                       "x":  817,
+                       "y":  650,
+                       "row":  650,
+                       "col":  817,
+                       "type":  "endpoint",
+                       "component":  null,
+                       "zoneOrder":  3,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00346",
+                       "x":  814,
+                       "y":  703,
+                       "row":  703,
+                       "col":  814,
+                       "type":  "path",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00347",
+                       "x":  890,
+                       "y":  702,
+                       "row":  702,
+                       "col":  890,
+                       "type":  "path",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00348",
+                       "x":  884,
+                       "y":  774,
+                       "row":  774,
+                       "col":  884,
+                       "type":  "junction",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00349",
+                       "x":  705,
+                       "y":  772,
+                       "row":  772,
+                       "col":  705,
+                       "type":  "junction",
+                       "component":  null,
+                       "zoneOrder":  5,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00352",
+                       "x":  889,
+                       "y":  867,
+                       "row":  867,
+                       "col":  889,
+                       "type":  "path",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00353",
+                       "x":  833,
+                       "y":  865,
+                       "row":  865,
+                       "col":  833,
+                       "type":  "junction",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00354",
+                       "x":  831,
+                       "y":  826,
+                       "row":  826,
+                       "col":  831,
+                       "type":  "endpoint",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00355",
+                       "x":  749,
+                       "y":  864,
+                       "row":  864,
+                       "col":  749,
+                       "type":  "path",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00356",
+                       "x":  752,
+                       "y":  907,
+                       "row":  907,
+                       "col":  752,
+                       "type":  "path",
+                       "component":  null,
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00357",
+                       "x":  706,
+                       "y":  907,
+                       "row":  907,
+                       "col":  706,
+                       "type":  "endpoint",
+                       "component":  null,
+                       "zoneOrder":  5,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00045",
+                       "x":  332,
+                       "y":  785,
+                       "row":  785,
+                       "col":  332,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  true
+                   },
+                   {
+                       "id":  "H00358",
+                       "x":  524,
+                       "y":  601,
+                       "row":  601,
+                       "col":  524,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00359",
+                       "x":  546,
+                       "y":  601,
+                       "row":  601,
+                       "col":  546,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00360",
+                       "x":  217,
+                       "y":  559,
+                       "row":  559,
+                       "col":  217,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00361",
+                       "x":  214,
+                       "y":  541,
+                       "row":  541,
+                       "col":  214,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00362",
+                       "x":  216,
+                       "y":  854,
+                       "row":  854,
+                       "col":  216,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00363",
+                       "x":  219,
+                       "y":  721,
+                       "row":  721,
+                       "col":  219,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00364",
+                       "x":  280,
+                       "y":  722,
+                       "row":  722,
+                       "col":  280,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00365",
+                       "x":  287,
+                       "y":  853,
+                       "row":  853,
+                       "col":  287,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00366",
+                       "x":  288,
+                       "y":  830,
+                       "row":  830,
+                       "col":  288,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00367",
+                       "x":  373,
+                       "y":  828,
+                       "row":  828,
+                       "col":  373,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00368",
+                       "x":  375,
+                       "y":  787,
+                       "row":  787,
+                       "col":  375,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00369",
+                       "x":  375,
+                       "y":  851,
+                       "row":  851,
+                       "col":  375,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00370",
+                       "x":  404,
+                       "y":  762,
+                       "row":  762,
+                       "col":  404,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00371",
+                       "x":  408,
+                       "y":  726,
+                       "row":  726,
+                       "col":  408,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00372",
+                       "x":  489,
+                       "y":  729,
+                       "row":  729,
+                       "col":  489,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00373",
+                       "x":  486,
+                       "y":  670,
+                       "row":  670,
+                       "col":  486,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00374",
+                       "x":  455,
+                       "y":  669,
+                       "row":  669,
+                       "col":  455,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00375",
+                       "x":  446,
+                       "y":  623,
+                       "row":  623,
+                       "col":  446,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00376",
+                       "x":  285,
+                       "y":  616,
+                       "row":  616,
+                       "col":  285,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00377",
+                       "x":  378,
+                       "y":  614,
+                       "row":  614,
+                       "col":  378,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00378",
+                       "x":  380,
+                       "y":  660,
+                       "row":  660,
+                       "col":  380,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00380",
+                       "x":  350,
+                       "y":  663,
+                       "row":  663,
+                       "col":  350,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00381",
+                       "x":  351,
+                       "y":  725,
+                       "row":  725,
+                       "col":  351,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00382",
+                       "x":  283,
+                       "y":  786,
+                       "row":  786,
+                       "col":  283,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00383",
+                       "x":  438,
+                       "y":  853,
+                       "row":  853,
+                       "col":  438,
+                       "type":  "endpoint",
+                       "component":  null,
+                       "zoneOrder":  5,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00384",
+                       "x":  568,
+                       "y":  774,
+                       "row":  774,
+                       "col":  568,
+                       "type":  "junction",
+                       "component":  null,
+                       "zoneOrder":  5,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00312",
+                       "x":  439,
+                       "y":  137,
+                       "row":  137,
+                       "col":  439,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00315",
+                       "x":  436,
+                       "y":  208,
+                       "row":  208,
+                       "col":  436,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00316",
+                       "x":  462,
+                       "y":  136,
+                       "row":  136,
+                       "col":  462,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00309",
+                       "x":  438,
+                       "y":  67,
+                       "row":  67,
+                       "col":  438,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00015",
+                       "x":  386,
+                       "y":  83,
+                       "row":  83,
+                       "col":  386,
+                       "type":  "endpoint",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00018",
+                       "x":  510,
+                       "y":  129,
+                       "row":  129,
+                       "col":  510,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00022",
+                       "x":  613,
+                       "y":  869,
+                       "row":  869,
+                       "col":  613,
+                       "type":  "endpoint",
+                       "component":  "C5",
+                       "zoneOrder":  2,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00024",
+                       "x":  625,
+                       "y":  763,
+                       "row":  763,
+                       "col":  625,
+                       "type":  "junction",
+                       "component":  "C5",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00033",
+                       "x":  775,
+                       "y":  235,
+                       "row":  235,
+                       "col":  775,
+                       "type":  "endpoint",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00035",
+                       "x":  793,
+                       "y":  220,
+                       "row":  220,
+                       "col":  793,
+                       "type":  "junction",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00037",
+                       "x":  809,
+                       "y":  234,
+                       "row":  234,
+                       "col":  809,
+                       "type":  "endpoint",
+                       "component":  "C1",
+                       "zoneOrder":  2,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00194",
+                       "x":  386,
+                       "y":  59.83,
+                       "row":  60,
+                       "col":  386,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00195",
+                       "x":  393.1,
+                       "y":  40,
+                       "row":  40,
+                       "col":  393,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00196",
+                       "x":  417.1,
+                       "y":  40,
+                       "row":  40,
+                       "col":  417,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00197",
+                       "x":  441.1,
+                       "y":  40,
+                       "row":  40,
+                       "col":  441,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00198",
+                       "x":  465.1,
+                       "y":  40,
+                       "row":  40,
+                       "col":  465,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00199",
+                       "x":  489.1,
+                       "y":  40,
+                       "row":  40,
+                       "col":  489,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00200",
+                       "x":  510,
+                       "y":  46.62,
+                       "row":  47,
+                       "col":  510,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00201",
+                       "x":  510,
+                       "y":  70.62,
+                       "row":  71,
+                       "col":  510,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00202",
+                       "x":  510,
+                       "y":  94.62,
+                       "row":  95,
+                       "col":  510,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00203",
+                       "x":  510,
+                       "y":  118.62,
+                       "row":  119,
+                       "col":  510,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00216",
+                       "x":  510,
+                       "y":  153,
+                       "row":  153,
+                       "col":  510,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00217",
+                       "x":  510,
+                       "y":  177,
+                       "row":  177,
+                       "col":  510,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00218",
+                       "x":  505,
+                       "y":  206,
+                       "row":  201,
+                       "col":  510,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00219",
+                       "x":  521.17,
+                       "y":  215,
+                       "row":  215,
+                       "col":  521,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00220",
+                       "x":  545.17,
+                       "y":  215,
+                       "row":  215,
+                       "col":  545,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00221",
+                       "x":  569.17,
+                       "y":  215,
+                       "row":  215,
+                       "col":  569,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00222",
+                       "x":  593.17,
+                       "y":  215,
+                       "row":  215,
+                       "col":  593,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00223",
+                       "x":  603,
+                       "y":  230.34,
+                       "row":  230,
+                       "col":  603,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00224",
+                       "x":  603,
+                       "y":  254.34,
+                       "row":  254,
+                       "col":  603,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00225",
+                       "x":  603,
+                       "y":  278.34,
+                       "row":  278,
+                       "col":  603,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00226",
+                       "x":  603,
+                       "y":  302.34,
+                       "row":  302,
+                       "col":  603,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00227",
+                       "x":  603,
+                       "y":  326.34,
+                       "row":  326,
+                       "col":  603,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00228",
+                       "x":  603,
+                       "y":  350.34,
+                       "row":  350,
+                       "col":  603,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00229",
+                       "x":  603,
+                       "y":  374.34,
+                       "row":  374,
+                       "col":  603,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00230",
+                       "x":  603,
+                       "y":  398.34,
+                       "row":  398,
+                       "col":  603,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00231",
+                       "x":  603,
+                       "y":  422.34,
+                       "row":  422,
+                       "col":  603,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00232",
+                       "x":  534,
+                       "y":  129,
+                       "row":  129,
+                       "col":  534,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00233",
+                       "x":  558,
+                       "y":  129,
+                       "row":  129,
+                       "col":  558,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00234",
+                       "x":  582,
+                       "y":  129,
+                       "row":  129,
+                       "col":  582,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00235",
+                       "x":  606,
+                       "y":  129,
+                       "row":  129,
+                       "col":  606,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00236",
+                       "x":  630,
+                       "y":  129,
+                       "row":  129,
+                       "col":  630,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00237",
+                       "x":  654,
+                       "y":  129,
+                       "row":  129,
+                       "col":  654,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00238",
+                       "x":  678,
+                       "y":  129,
+                       "row":  129,
+                       "col":  678,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00239",
+                       "x":  702,
+                       "y":  129,
+                       "row":  129,
+                       "col":  702,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00240",
+                       "x":  726,
+                       "y":  129,
+                       "row":  129,
+                       "col":  726,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00241",
+                       "x":  750,
+                       "y":  129,
+                       "row":  129,
+                       "col":  750,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00242",
+                       "x":  774,
+                       "y":  129,
+                       "row":  129,
+                       "col":  774,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00243",
+                       "x":  793,
+                       "y":  136.34,
+                       "row":  136,
+                       "col":  793,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00244",
+                       "x":  793,
+                       "y":  160.34,
+                       "row":  160,
+                       "col":  793,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00245",
+                       "x":  793,
+                       "y":  184.34,
+                       "row":  184,
+                       "col":  793,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00246",
+                       "x":  793,
+                       "y":  208.34,
+                       "row":  208,
+                       "col":  793,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00249",
+                       "x":  614,
+                       "y":  845.41,
+                       "row":  845,
+                       "col":  614,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00250",
+                       "x":  614,
+                       "y":  821.41,
+                       "row":  821,
+                       "col":  614,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00251",
+                       "x":  614,
+                       "y":  797.41,
+                       "row":  797,
+                       "col":  614,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  5,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00252",
+                       "x":  615,
+                       "y":  773.83,
+                       "row":  774,
+                       "col":  615,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00262",
+                       "x":  614,
+                       "y":  743.56,
+                       "row":  744,
+                       "col":  614,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  4,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00263",
+                       "x":  614,
+                       "y":  719.56,
+                       "row":  720,
+                       "col":  614,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  2,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00264",
+                       "x":  623.72,
+                       "y":  700,
+                       "row":  700,
+                       "col":  624,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  2,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00265",
+                       "x":  645.75,
+                       "y":  695.25,
+                       "row":  695,
+                       "col":  646,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  2,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00266",
+                       "x":  650,
+                       "y":  673.01,
+                       "row":  673,
+                       "col":  650,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  2,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00267",
+                       "x":  657.77,
+                       "y":  652.23,
+                       "row":  652,
+                       "col":  658,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  2,
+                       "area_type":  "zone",
+                       "challengePoint":  false
+                   },
+                   {
+                       "id":  "H00269",
+                       "x":  649,
+                       "y":  763,
+                       "row":  763,
+                       "col":  649,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00270",
+                       "x":  673,
+                       "y":  763,
+                       "row":  763,
+                       "col":  673,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00271",
+                       "x":  697,
+                       "y":  763,
+                       "row":  763,
+                       "col":  697,
+                       "type":  "path",
+                       "component":  "C5",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00280",
+                       "x":  792.79,
+                       "y":  220,
+                       "row":  220,
+                       "col":  793,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  3,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00303",
+                       "x":  253,
+                       "y":  229,
+                       "row":  229,
+                       "col":  253,
+                       "type":  "endpoint",
+                       "component":  "C1",
+                       "zoneOrder":  1,
+                       "area_type":  "zone"
+                   },
+                   {
+                       "id":  "H00304",
+                       "x":  347,
+                       "y":  92,
+                       "row":  92,
+                       "col":  347,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00305",
+                       "x":  346,
+                       "y":  67,
+                       "row":  67,
+                       "col":  346,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   },
+                   {
+                       "id":  "H00324",
+                       "x":  658,
+                       "y":  136,
+                       "row":  136,
+                       "col":  658,
+                       "type":  "path",
+                       "component":  "C1",
+                       "zoneOrder":  null,
+                       "area_type":  "neutral_corridor"
+                   }
+               ],
+    "connections":  [
+                        {
+                            "from":  "H00272",
+                            "to":  "H00273"
+                        },
+                        {
+                            "from":  "H00273",
+                            "to":  "H00274"
+                        },
+                        {
+                            "from":  "H00274",
+                            "to":  "H00275"
+                        },
+                        {
+                            "from":  "H00275",
+                            "to":  "H00276"
+                        },
+                        {
+                            "from":  "H00276",
+                            "to":  "H00277"
+                        },
+                        {
+                            "from":  "H00277",
+                            "to":  "H00038"
+                        },
+                        {
+                            "from":  "H00038",
+                            "to":  "H00281"
+                        },
+                        {
+                            "from":  "H00281",
+                            "to":  "H00039"
+                        },
+                        {
+                            "from":  "H00038",
+                            "to":  "H00282"
+                        },
+                        {
+                            "from":  "H00282",
+                            "to":  "H00042"
+                        },
+                        {
+                            "from":  "H00025",
+                            "to":  "H00173"
+                        },
+                        {
+                            "from":  "H00025",
+                            "to":  "H00175"
+                        },
+                        {
+                            "to":  "H00288",
+                            "from":  "H00019"
+                        },
+                        {
+                            "to":  "H00290",
+                            "from":  "H00288"
+                        },
+                        {
+                            "to":  "H00290",
+                            "from":  "H00289"
+                        },
+                        {
+                            "to":  "H00291",
+                            "from":  "H00290"
+                        },
+                        {
+                            "to":  "H00292",
+                            "from":  "H00291"
+                        },
+                        {
+                            "to":  "H00293",
+                            "from":  "H00292"
+                        },
+                        {
+                            "to":  "H00330",
+                            "from":  "H00293"
+                        },
+                        {
+                            "to":  "H00295",
+                            "from":  "H00291"
+                        },
+                        {
+                            "to":  "H00296",
+                            "from":  "H00295"
+                        },
+                        {
+                            "to":  "H00297",
+                            "from":  "H00296"
+                        },
+                        {
+                            "to":  "H00298",
+                            "from":  "H00297"
+                        },
+                        {
+                            "to":  "H00299",
+                            "from":  "H00298"
+                        },
+                        {
+                            "from":  "H00327",
+                            "to":  "H00328"
+                        },
+                        {
+                            "from":  "H00175",
+                            "to":  "H00332"
+                        },
+                        {
+                            "from":  "H00332",
+                            "to":  "H00333"
+                        },
+                        {
+                            "to":  "H00329",
+                            "from":  "H00173"
+                        },
+                        {
+                            "to":  "H00330",
+                            "from":  "H00329"
+                        },
+                        {
+                            "from":  "H00333",
+                            "to":  "H00328"
+                        },
+                        {
+                            "from":  "H00328",
+                            "to":  "H00334"
+                        },
+                        {
+                            "from":  "H00334",
+                            "to":  "H00335"
+                        },
+                        {
+                            "from":  "H00335",
+                            "to":  "H00336"
+                        },
+                        {
+                            "from":  "H00336",
+                            "to":  "H00337"
+                        },
+                        {
+                            "from":  "H00337",
+                            "to":  "H00338"
+                        },
+                        {
+                            "from":  "H00328",
+                            "to":  "H00339"
+                        },
+                        {
+                            "from":  "H00339",
+                            "to":  "H00340"
+                        },
+                        {
+                            "from":  "H00340",
+                            "to":  "H00341"
+                        },
+                        {
+                            "from":  "H00341",
+                            "to":  "H00342"
+                        },
+                        {
+                            "from":  "H00342",
+                            "to":  "H00343"
+                        },
+                        {
+                            "from":  "H00343",
+                            "to":  "H00344"
+                        },
+                        {
+                            "from":  "H00341",
+                            "to":  "H00345"
+                        },
+                        {
+                            "from":  "H00345",
+                            "to":  "H00346"
+                        },
+                        {
+                            "from":  "H00346",
+                            "to":  "H00347"
+                        },
+                        {
+                            "from":  "H00347",
+                            "to":  "H00348"
+                        },
+                        {
+                            "from":  "H00348",
+                            "to":  "H00352"
+                        },
+                        {
+                            "from":  "H00352",
+                            "to":  "H00353"
+                        },
+                        {
+                            "from":  "H00353",
+                            "to":  "H00354"
+                        },
+                        {
+                            "from":  "H00353",
+                            "to":  "H00355"
+                        },
+                        {
+                            "from":  "H00355",
+                            "to":  "H00356"
+                        },
+                        {
+                            "to":  "H00364",
+                            "from":  "H00045"
+                        },
+                        {
+                            "to":  "H00381",
+                            "from":  "H00045"
+                        },
+                        {
+                            "to":  "H00366",
+                            "from":  "H00045"
+                        },
+                        {
+                            "to":  "H00367",
+                            "from":  "H00045"
+                        },
+                        {
+                            "to":  "H00381",
+                            "from":  "H00364"
+                        },
+                        {
+                            "to":  "H00368",
+                            "from":  "H00381"
+                        },
+                        {
+                            "to":  "H00368",
+                            "from":  "H00367"
+                        },
+                        {
+                            "to":  "H00361",
+                            "from":  "H00360"
+                        },
+                        {
+                            "to":  "H00363",
+                            "from":  "H00360"
+                        },
+                        {
+                            "to":  "H00362",
+                            "from":  "H00363"
+                        },
+                        {
+                            "to":  "H00364",
+                            "from":  "H00363"
+                        },
+                        {
+                            "to":  "H00365",
+                            "from":  "H00362"
+                        },
+                        {
+                            "to":  "H00369",
+                            "from":  "H00365"
+                        },
+                        {
+                            "to":  "H00367",
+                            "from":  "H00369"
+                        },
+                        {
+                            "to":  "H00366",
+                            "from":  "H00365"
+                        },
+                        {
+                            "to":  "H00371",
+                            "from":  "H00370"
+                        },
+                        {
+                            "to":  "H00372",
+                            "from":  "H00371"
+                        },
+                        {
+                            "to":  "H00373",
+                            "from":  "H00372"
+                        },
+                        {
+                            "to":  "H00344",
+                            "from":  "H00373"
+                        },
+                        {
+                            "to":  "H00374",
+                            "from":  "H00373"
+                        },
+                        {
+                            "to":  "H00375",
+                            "from":  "H00374"
+                        },
+                        {
+                            "to":  "H00377",
+                            "from":  "H00376"
+                        },
+                        {
+                            "to":  "H00378",
+                            "from":  "H00377"
+                        },
+                        {
+                            "to":  "H00380",
+                            "from":  "H00378"
+                        },
+                        {
+                            "to":  "H00381",
+                            "from":  "H00380"
+                        },
+                        {
+                            "to":  "H00376",
+                            "from":  "H00364"
+                        },
+                        {
+                            "to":  "H00359",
+                            "from":  "H00358"
+                        },
+                        {
+                            "to":  "H00027",
+                            "from":  "H00359"
+                        },
+                        {
+                            "to":  "H00382",
+                            "from":  "H00045"
+                        },
+                        {
+                            "to":  "H00368",
+                            "from":  "H00045"
+                        },
+                        {
+                            "from":  "H00358",
+                            "to":  "H00211"
+                        },
+                        {
+                            "from":  "H00211",
+                            "to":  "H00375"
+                        },
+                        {
+                            "from":  "H00211",
+                            "to":  "H00373"
+                        },
+                        {
+                            "from":  "H00375",
+                            "to":  "H00377"
+                        },
+                        {
+                            "from":  "H00370",
+                            "to":  "H00368"
+                        },
+                        {
+                            "to":  "H00366",
+                            "from":  "H00382"
+                        },
+                        {
+                            "to":  "H00364",
+                            "from":  "H00382"
+                        },
+                        {
+                            "to":  "H00291",
+                            "from":  "H00361"
+                        },
+                        {
+                            "to":  "H00296",
+                            "from":  "H00361"
+                        },
+                        {
+                            "from":  "H00384",
+                            "to":  "H00349"
+                        },
+                        {
+                            "from":  "H00384",
+                            "to":  "H00357"
+                        },
+                        {
+                            "from":  "H00384",
+                            "to":  "H00383"
+                        },
+                        {
+                            "from":  "H00369",
+                            "to":  "H00383"
+                        },
+                        {
+                            "from":  "H00349",
+                            "to":  "H00272"
+                        },
+                        {
+                            "from":  "H00357",
+                            "to":  "H00356"
+                        },
+                        {
+                            "from":  "H00173",
+                            "to":  "H00175"
+                        },
+                        {
+                            "from":  "H00289",
+                            "to":  "H00025"
+                        },
+                        {
+                            "from":  "H00312",
+                            "to":  "H00316"
+                        },
+                        {
+                            "from":  "H00312",
+                            "to":  "H00315"
+                        },
+                        {
+                            "from":  "H00312",
+                            "to":  "H00309"
+                        },
+                        {
+                            "from":  "H00173",
+                            "to":  "H00218"
+                        },
+                        {
+                            "from":  "H00299",
+                            "to":  "H00303"
+                        },
+                        {
+                            "from":  "H00324",
+                            "to":  "H00327"
+                        },
+                        {
+                            "from":  "H00316",
+                            "to":  "H00324"
+                        },
+                        {
+                            "from":  "H00305",
+                            "to":  "H00309"
+                        },
+                        {
+                            "from":  "H00218",
+                            "to":  "H00315"
+                        },
+                        {
+                            "from":  "H00303",
+                            "to":  "H00304"
+                        },
+                        {
+                            "from":  "H00304",
+                            "to":  "H00305"
+                        }
+                    ],
+    "special_connections":  [
+                                {
+                                    "from":  "H00287",
+                                    "to":  "H00025",
+                                    "type":  "spawn_access",
+                                    "access_id":  "original-c1",
+                                    "distance_px":  57.18,
+                                    "requires_validation":  false
+                                },
+                                {
+                                    "from":  "H00287",
+                                    "to":  "H00019",
+                                    "type":  "spawn_access",
+                                    "access_id":  "lateral-c1",
+                                    "distance_px":  63.32,
+                                    "requires_validation":  false
+                                },
+                                {
+                                    "from":  "H00287",
+                                    "to":  "H00027",
+                                    "type":  "spawn_access",
+                                    "access_id":  "lower-path",
+                                    "distance_px":  60.79,
+                                    "requires_validation":  false
+                                }
+                            ],
+    "entrances":  [
+
+                  ],
+    "spawn_id":  "H00287",
+    "source":  {
+                   "pixel_count":  5893,
+                   "component_count":  12,
+                   "junction_count":  15
+               },
+    "zone_classification":  {
+                                "status":  "provisional",
+                                "method":  "conservative_component_propagation",
+                                "neutral_corridors":  97,
+                                "classified_houses":  190
+                            }
 }
