@@ -129,6 +129,12 @@ export function beginMovement(maze) {
         );
     }
 
+    // O movimento pode ter vários trechos no mesmo turno (paradas em bifurcações).
+    // Se já estamos na fase de movimento, continuar não é um erro.
+    if (getState().turn.phase === PHASE.MOVEMENT) {
+        return { ok: true, phase: PHASE.MOVEMENT };
+    }
+
     return enterPhase(PHASE.MOVEMENT);
 }
 
@@ -243,6 +249,9 @@ function validateMovementRoute(maze, path) {
                 "O caminho contém uma casa inexistente."
             );
         }
+
+        // A casa de origem é onde o peão já está: só as casas seguintes precisam estar liberadas.
+        if (i === 0) continue;
 
         const isFirstStep = i === 1;
         const originNode = isFirstStep
