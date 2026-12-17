@@ -4,19 +4,30 @@ import {
 } from "./characters.js";
 import { resetState, getState, setAbilityUsed, startCombat, endCombat } from "./gameState.js";
 
-console.log("Total de personagens (4):", getAllCharacters().length);
-console.log("Designer lógica (2):", getAttribute("designer-etico", ATTRIBUTE.LOGIC));
-console.log("Pesquisadora empatia (3):", getAttribute("pesquisadora-usuario", ATTRIBUTE.EMPATHY));
-console.log("Desenvolvedora técnica (3):", getAttribute("desenvolvedora", ATTRIBUTE.TECHNIQUE));
-console.log("Mediador técnica (2):", getAttribute("mediador", ATTRIBUTE.TECHNIQUE));
-console.log("Atributo inexistente (null):", getAttribute("mediador", "forca"));
-console.log("Personagem inexistente (null):", getCharacter("mago"));
-console.log("Existe designer-etico (true):", characterExists("designer-etico"));
-console.log("Existe mago (false):", characterExists("mago"));
-console.log("Nome da habilidade (Gestão de Crise):", getCharacter("mediador").ability.name);
+let failures = 0;
+
+function check(label, actual, expected) {
+  const ok = JSON.stringify(actual) === JSON.stringify(expected);
+  if (!ok) failures++;
+  console.log(
+    `${ok ? "OK    " : "FALHOU"} ${label}`,
+    ok ? "" : `-> recebido ${JSON.stringify(actual)}, esperado ${JSON.stringify(expected)}`
+  );
+}
+
+check("Total de personagens", getAllCharacters().length, 4);
+check("Designer lógica", getAttribute("designer-etico", ATTRIBUTE.LOGIC), 2);
+check("Pesquisadora empatia", getAttribute("pesquisadora-usuario", ATTRIBUTE.EMPATHY), 3);
+check("Desenvolvedora técnica", getAttribute("desenvolvedora", ATTRIBUTE.TECHNIQUE), 3);
+check("Mediador técnica", getAttribute("mediador", ATTRIBUTE.TECHNIQUE), 2);
+check("Atributo inexistente", getAttribute("mediador", "forca"), null);
+check("Personagem inexistente", getCharacter("mago"), null);
+check("Existe designer-etico", characterExists("designer-etico"), true);
+check("Existe mago", characterExists("mago"), false);
+check("Nome da habilidade do Mediador", getCharacter("mediador").ability.name, "Gestão de Crise");
 
 try { getCharacter("mediador").attributes.tecnica = 99; } catch (e) {}
-console.log("Congelado, ainda 2 (2):", getAttribute("mediador", ATTRIBUTE.TECHNIQUE));
+check("Congelado: Técnica do Mediador continua 2", getAttribute("mediador", ATTRIBUTE.TECHNIQUE), 2);
 
 resetState({
   players: [
@@ -27,30 +38,30 @@ resetState({
   ],
 });
 
-console.log("Personagem de p1 (Designer Ético):", getPlayerCharacter("p1").name);
-console.log("Atributo de p3 (3):", getPlayerAttribute("p3", ATTRIBUTE.EMPATHY));
-console.log("Jogador inexistente (null):", getPlayerCharacter("xx"));
+check("Personagem de p1", getPlayerCharacter("p1").name, "Designer Ético");
+check("Atributo de p3 (Empatia)", getPlayerAttribute("p3", ATTRIBUTE.EMPATHY), 3);
+check("Jogador inexistente", getPlayerCharacter("xx"), null);
 
-console.log("p1 disponível (true):", isAbilityAvailable("p1"));
-console.log("p1 marca uso (true):", markAbilityUsed("p1"));
-console.log("p1 disponível (false):", isAbilityAvailable("p1"));
-console.log("p1 marca de novo (false):", markAbilityUsed("p1"));
-console.log("p2 continua disponível (true):", isAbilityAvailable("p2"));
-setAbilityUsed("p1", false); 
-console.log("p1 após nova rodada (true):", isAbilityAvailable("p1"));
+check("p1 disponível", isAbilityAvailable("p1"), true);
+check("p1 marca uso", markAbilityUsed("p1"), true);
+check("p1 indisponível depois do uso", isAbilityAvailable("p1"), false);
+check("p1 marca de novo", markAbilityUsed("p1"), false);
+check("p2 continua disponível", isAbilityAvailable("p2"), true);
+setAbilityUsed("p1", false);
+check("p1 após nova rodada", isAbilityAvailable("p1"), true);
 
-console.log("Sem combate, p3 (false):", isAbilityAvailable("p3"));
+check("Sem combate, p3 indisponível", isAbilityAvailable("p3"), false);
 startCombat("ogro-popup");
-console.log("Em combate, p3 (true):", isAbilityAvailable("p3"));
-console.log("p3 usa (true):", markAbilityUsed("p3"));
-console.log("p4 depois de p3 (false):", isAbilityAvailable("p4"));
-console.log("p3 de novo (false):", markAbilityUsed("p3"));
+check("Em combate, p3 disponível", isAbilityAvailable("p3"), true);
+check("p3 usa", markAbilityUsed("p3"), true);
+check("p4 indisponível depois de p3", isAbilityAvailable("p4"), false);
+check("p3 de novo", markAbilityUsed("p3"), false);
 endCombat();
 startCombat("espectro-taxa");
-console.log("Novo combate, p4 (true):", isAbilityAvailable("p4"));
+check("Depois de encerrar um combate e iniciar outro, p4 disponível", isAbilityAvailable("p4"), true);
 
-console.log("Jogador inexistente (false):", isAbilityAvailable("xx"));
-console.log("Marcar inexistente (false):", markAbilityUsed("xx"));
+check("Jogador inexistente: habilidade indisponível", isAbilityAvailable("xx"), false);
+check("Marcar jogador inexistente", markAbilityUsed("xx"), false);
 
 console.log("\n--- Testes de Desenvolvedora e Mediador ---");
 
@@ -63,12 +74,19 @@ resetState({
   ],
 });
 
-console.log("p1 Desenvolvedora disponível (true):", isAbilityAvailable("p1"));
-console.log("p1 usa Inspeção de Código (true):", markAbilityUsed("p1"));
-console.log("p1 indisponível (false):", isAbilityAvailable("p1"));
-console.log("p2 continua disponível (true):", isAbilityAvailable("p2"));
+check("p1 Desenvolvedora disponível", isAbilityAvailable("p1"), true);
+check("p1 usa Inspeção de Código", markAbilityUsed("p1"), true);
+check("p1 indisponível", isAbilityAvailable("p1"), false);
+check("p2 continua disponível", isAbilityAvailable("p2"), true);
 
-console.log("p3 mediador disponível (true):", isAbilityAvailable("p3"));
-console.log("p3 usa Gestão de Crise (true):", markAbilityUsed("p3"));
-console.log("p3 indisponível (false):", isAbilityAvailable("p3"));
-console.log("p4 continua disponível (true):", isAbilityAvailable("p4"));
+check("p3 Mediador disponível", isAbilityAvailable("p3"), true);
+check("p3 usa Gestão de Crise", markAbilityUsed("p3"), true);
+check("p3 indisponível", isAbilityAvailable("p3"), false);
+check("p4 continua disponível", isAbilityAvailable("p4"), true);
+
+if (failures > 0) {
+  console.log(`\n${failures} teste(s) falharam.`);
+  process.exitCode = 1;
+} else {
+  console.log("\nTodos os testes passaram.");
+}
